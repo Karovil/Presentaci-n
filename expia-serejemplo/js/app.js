@@ -178,6 +178,7 @@
     notes.textContent = S[i].notes;
     [...pace.children].forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); if (k !== i) b.style.setProperty('--p', k < i ? 1 : 0); });
     radarFor[S[i].id]();
+    SX.sound.scene(S[i].id);
     countUp(secs[i]);
     if (S[i].id === 'close' && t0 !== null && !stopped) stopped = performance.now();
     if (S[i].id !== 'close' && stopped) stopped = null;
@@ -214,6 +215,7 @@
     else if (k === 'f' || k === 'F') { document.fullscreenElement ? document.exitFullscreen?.() : document.documentElement.requestFullscreen?.(); }
     else if (k === 'n' || k === 'N') document.body.classList.toggle('show-notes');
     else if (k === 'a' || k === 'A') toggleAuto();
+    else if (k === 'm' || k === 'M') SX.sound.toggle();
     else if (k === 'r' || k === 'R') { t0 = performance.now(); stopped = null; go(0); }
   });
   let acc = 0, accT = 0;
@@ -234,6 +236,7 @@
 
   document.querySelector('.start--go').addEventListener('click', start);
   document.querySelector('.start--auto').addEventListener('click', toggleAuto);
+  document.querySelector('.snd').addEventListener('click', (e) => { e.currentTarget.blur(); SX.sound.toggle(); });
   addEventListener('resize', () => { if (idx >= 0) radarFor[S[idx].id](); });
 
   /* Inicio: pantalla de espera (o salto directo con #N) */

@@ -8,6 +8,13 @@ Una presentación que **es un reloj**: al iniciar, arriba a la derecha corre un 
 Todo sucede sobre **un radar persistente**: primero detecta los incidentes de 2026 en la banca,
 después se llena de ruido, el ruido converge en EXPIA (sus fuentes, sus agentes y sus módulos) y al final aparece la ruta hasta el core.
 
+## Música
+Música de suspenso estilo tráiler, **generada en vivo por el navegador** (Web Audio): no hay archivos de audio ni licencias, y funciona sin conexión.
+Empieza al pulsar *Iniciar*: dron grave, latido, tic-tac de reloj y golpes "braam" con el título.
+Al entrar a "La banca, en la mira" hay un impacto y queda un fondo bajo para hablar encima;
+en "Qué es EXPIA" la tensión se resuelve en un acorde cálido, y el cierre tiene un último golpe.
+`M` o el botón *Sonido* (arriba a la derecha) silencia o activa la música.
+
 ## Audiencia y enfoque
 Pensada para **vicepresidentes**: sin términos técnicos y con foco en la **banca y el core bancario**.
 Habla de clientes, dinero, confianza y **exposición** de la organización. EXPIA no prioriza ni decide: muestra y consolida; las decisiones las toma el equipo.
@@ -36,6 +43,7 @@ Habla de clientes, dinero, confianza y **exposición** de la organización. EXPI
 ## Estructura
 - `js/data.js` — **todo el texto**, cifras, tiempos y guion (editar solo aquí)
 - `js/radar.js` — el radar (lienzo): barrido, incidentes, ruido, agentes y ruta
+- `js/sound.js` — música de suspenso (Web Audio)
 - `js/app.js` — escenas, reloj, contadores y navegación
 - `css/styles.css` — identidad visual de EXPIA
 - `GUION.md` — guion completo y fuentes
