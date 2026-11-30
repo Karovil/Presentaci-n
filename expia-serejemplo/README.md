@@ -34,7 +34,7 @@ Habla de clientes, dinero, confianza y **exposición** de la organización. EXPI
 | 10 | Cierre | 16 | EXPIA la mantiene en el radar. **Hagamos de nuestra organización el ejemplo.** |
 
 ## Controles
-- `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa
+- `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa · `M`: música
 - `N`: mostrar el guion de la escena (notas del presentador)
 - `A`: modo automático (cada escena dura su tiempo asignado; total 3:00)
 - `R`: reiniciar el reloj · `#N` en la URL salta a la escena N
