@@ -10,9 +10,10 @@ después se llena de ruido, el ruido converge en EXPIA (sus fuentes, sus agentes
 
 ## Música
 Música de suspenso estilo tráiler, **generada en vivo por el navegador** (Web Audio): no hay archivos de audio ni licencias, y funciona sin conexión.
-Empieza al pulsar *Iniciar*: dron grave, latido, tic-tac de reloj y golpes "braam" con el título.
-Al entrar a "La banca, en la mira" hay un impacto y queda un fondo bajo para hablar encima;
-en "Qué es EXPIA" la tensión se resuelve en un acorde cálido, y el cierre tiene un último golpe.
+- **El problema (01–06): suspenso.** Al pulsar *Iniciar*: dron grave, latido, tic-tac de reloj y golpes con el título; impacto al entrar al radar de la banca y luego un fondo bajo para hablar encima.
+- **La solución (07–09): calma.** El reloj se apaga y entra una progresión cálida en modo mayor con un arpegio suave.
+- **Cierre: la organización, a salvo.** Una subida luminosa y un gran acorde mayor justo con "Hagamos de nuestra organización el ejemplo".
+
 `M` o el botón *Sonido* (arriba a la derecha) silencia o activa la música.
 
 ## Audiencia y enfoque
