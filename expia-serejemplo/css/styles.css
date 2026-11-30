@@ -213,6 +213,39 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .ask { margin-top: 34px; padding: 12px 22px; border: 1px solid var(--line-2); border-radius: 30px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); }
 .sources { position: absolute; bottom: 44px; left: var(--pad); right: var(--pad); font-family: var(--mono); font-size: 9px; color: var(--muted); letter-spacing: 0.04em; line-height: 1.6; }
 
+/* ---------- Lo que ya hicimos / Lo que sigue ---------- */
+.h2--done { max-width: 22ch; margin-bottom: 26px; }
+.wins { list-style: none; display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.wins li { display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding: 14px 18px; background: rgba(5, 7, 11, 0.85); border-left: 2px solid var(--c); opacity: 0; transform: translateX(-12px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); }
+.is-active .wins li { opacity: 1; transform: none; }
+.is-active .wins li:nth-child(1) { transition-delay: 0.9s; }
+.is-active .wins li:nth-child(2) { transition-delay: 2.2s; }
+.is-active .wins li:nth-child(3) { transition-delay: 3.5s; }
+.is-active .wins li:nth-child(4) { transition-delay: 4.8s; }
+.wins i { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--c); padding-top: 3px; }
+.wins b { display: block; font-size: clamp(16px, 1.5vw, 20px); color: var(--ink); }
+.wins span { font-size: 13.5px; color: var(--ink-2); line-height: 1.4; }
+.road { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.road__step { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px; background: rgba(5, 7, 11, 0.85); opacity: 0; transform: translateY(10px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); }
+.road__step::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--dim); }
+.is-active .road__step { opacity: 1; transform: none; }
+.is-active .road__step:nth-child(1) { transition-delay: 0.8s; }
+.is-active .road__step:nth-child(2) { transition-delay: 2s; }
+.is-active .road__step:nth-child(3) { transition-delay: 3.4s; }
+.road__step i { font-style: normal; font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.road__step b { font-size: clamp(17px, 1.6vw, 22px); font-weight: 500; }
+.road__step span { font-size: 13px; color: var(--ink-2); line-height: 1.4; }
+.road__step.is-done::before { background: var(--green); }
+.road__step.is-done i { color: var(--green); }
+.road__step.is-next::before { background: var(--cyan); }
+.road__step.is-next i, .road__step.is-next b { color: var(--cyan); }
+.road__step.is-later b { color: var(--ink-2); }
+
+.scene--next .col--wide { max-width: min(680px, 44vw); }
+.proof { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; padding: 7px 16px; border: 1px solid rgba(61, 220, 151, 0.45); border-radius: 30px; background: rgba(61, 220, 151, 0.08); font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; color: var(--green); opacity: 0; transition: opacity 0.8s var(--ease) 1.2s; }
+.proof i { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+.is-active .proof { opacity: 1; }
+
 /* ---------- Sonido ---------- */
 .top__right { display: flex; align-items: center; gap: 10px; }
 .snd { display: flex; align-items: flex-end; gap: 2px; height: 30px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 30px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); }
@@ -250,6 +283,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .pillars { grid-template-columns: 1fr 1fr; bottom: 50px; }
   .pillars div { padding: 10px 12px; }
   .pillars div:not(.pillars__decide) span { display: none; }
+  .road { grid-template-columns: 1fr; }
+  .wins span { font-size: 12px; }
   .pillars .pillars__decide { grid-column: 1 / -1; }
   .stats { gap: 18px; }
   .corner.br { left: var(--pad); }

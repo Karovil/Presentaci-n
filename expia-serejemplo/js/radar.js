@@ -74,7 +74,8 @@ SX.radar = (() => {
     sources: { items: [], show: 0, tshow: 0, t0: 0, r: 0.82, kind: 'source' },
     agents:  { items: [], show: 0, tshow: 0, t0: 0, r: 0.46, kind: 'agent' },
   };
-  let core = 0, tcore = 0;
+  let core = 0, tcore = 0, soonHl = 0, tsoonHl = 0;
+  function soon(on) { tsoonHl = on ? 1 : 0; }
   function setHub(key, list) {
     const h = hubs[key], n = list.length, off = key === 'agents' ? -90 : -90 + 180 / n;
     h.items = list.map((it, i) => {
@@ -235,20 +236,31 @@ SX.radar = (() => {
 
     /* Hubs: fuentes conectadas y agentes orquestados */
     core = lerp(core, tcore, Math.min(1, dt * 2.5));
+    soonHl = lerp(soonHl, tsoonHl, Math.min(1, dt * 2.5));
     for (const key of ['sources', 'agents']) {
       const h = hubs[key];
       h.show = lerp(h.show, h.tshow, Math.min(1, dt * 2.5));
       if (h.show < 0.01) continue;
       const el = (now - h.t0) / 1000, n = h.items.length;
       h.items.forEach((it, i) => {
-        const on = Math.max(0, Math.min(1, (el - 0.6 - i * (key === 'agents' ? 0.45 : 0.3)) * 1.6)) * h.show;
+        let on = Math.max(0, Math.min(1, (el - 0.6 - i * (key === 'agents' ? 0.45 : 0.3)) * 1.6)) * h.show;
         if (on <= 0) return;
+        /* Próximamente: tenue y punteado; en "Lo que sigue" se enciende */
+        if (it.soon) {
+          on *= 0.4 + 0.6 * soonHl;
+          const ph = (now / 1200) % 1;
+          if (soonHl > 0.05) {
+            const [hx, hy] = P(it.x, it.y);
+            ctx.strokeStyle = rgba(COL[it.c], (1 - ph) * 0.9 * soonHl * on); ctx.lineWidth = 1.4;
+            ctx.beginPath(); ctx.arc(hx, hy, 8 + ph * 30, 0, TAU); ctx.stroke();
+          }
+        } else if (soonHl > 0.05 && key === 'sources') on *= 1 - 0.45 * soonHl;
         const c = COL[it.c || 'cyan'];
         const [x, y] = P(it.x, it.y);
         const [x0, y0] = P(it.x * 0.2, it.y * 0.2);
         /* enlace con el núcleo */
         ctx.strokeStyle = rgba(c, 0.28 * on); ctx.lineWidth = 1;
-        ctx.setLineDash(key === 'sources' ? [3, 5] : []);
+        ctx.setLineDash(key === 'sources' ? (it.soon ? [1, 6] : [3, 5]) : []);
         ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x0, y0); ctx.stroke();
         ctx.setLineDash([]);
         /* flujo: datos que entran (fuentes) · tareas y respuestas (agentes) */
@@ -376,5 +388,5 @@ SX.radar = (() => {
   addEventListener('resize', resize);
   requestAnimationFrame(frame);
 
-  return { view, setEvents, showEvents, makeNoise, showNoise, collapseNoise, setHub, showHub, setChain, showChain, ping, set speed(s) { speed = s; } };
+  return { view, soon, setEvents, showEvents, makeNoise, showNoise, collapseNoise, setHub, showHub, setChain, showChain, ping, set speed(s) { speed = s; } };
 })();

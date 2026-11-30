@@ -1,7 +1,7 @@
 # Guion · EXPIA en el radar (≤ 3:00)
 
 **Audiencia:** vicepresidentes. Lenguaje de negocio, sin tecnicismos.
-**Estructura:** el mundo y la banca (≈ 1:30) → **EXPIA, la solución** (≈ 1:30): qué es, a qué se conecta, cómo orquesta agentes y qué nos muestra.
+**Estructura:** el mundo y la banca (≈ 1:16) → **EXPIA, la solución** (≈ 1:44): qué es, cómo orquesta agentes, lo que ya hicimos y lo que sigue.
 
 ## Qué decir de EXPIA (en simple)
 - **Qué es:** el primer orquestador de agentes de ciberseguridad de la organización.
@@ -15,31 +15,45 @@ Tenemos tres minutos. Un atacante necesita menos.
 **02 · La banca, en la mira (0:10)**
 Este es el radar de 2026 para la banca: JPMorgan, Visa y Mastercard en noviembre; BBVA y Nu aquí en Colombia; dieciséis entidades en Corea atacadas con inteligencia artificial. Un mismo patrón: la puerta estaba abierta.
 
-**03 · Lo que cuesta (0:32)**
-Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera, y tres millones de rescate exigidos a la banca, más que a cualquier industria.
+**03 · Lo que cuesta (0:28)**
+Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.
 
-**04 · La carrera (0:46)**
-Es una carrera, y muchas veces la perdemos antes de empezar: los atacantes usan una falla una semana antes de que exista la solución. Pasó con ARTEX, una herramienta de ataque con inteligencia artificial: la usaron desde agosto y la alerta del FBI llegó en noviembre. La solución llega después del ataque.
+**04 · La carrera (0:38)**
+Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.
 
-**05 · El atacante ya automatizó (1:04)**
-Y ya automatizaron: en octubre, un orquestador de inteligencia artificial dirigió a sus agentes contra más de doscientas organizaciones en catorce países, en once días. Ellos usan agentes. ¿Y nosotros?
+**05 · El atacante ya automatizó (0:52)**
+Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?
 
-**06 · Vista aislada (1:20)**
-Y nosotros vemos la organización por partes: las vulnerabilidades en una herramienta, los controles en otra, los accesos en otra. Cada una muestra su pedazo, pero nadie ve la exposición completa de la organización.
+**06 · Vista aislada (1:04)**
+Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.
 
-**07 · Qué es EXPIA (1:34)**
-Por eso construimos EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: se conecta a ello. Vulnerabilidades, controles CIS, excepciones a nuestras líneas base, el firewall, GRC, nuestros activos y quién tiene acceso. Todo en un solo lugar.
+**07 · Qué es EXPIA (1:16)**
+Por eso estamos construyendo EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
 
-**08 · Agentes y módulos (1:58)**
-Y funciona como un director de orquesta. Cada pregunta la reparte entre tres agentes especialistas: ARGUS revisa vulnerabilidades, AEGIS verifica controles y excepciones, AGORA evalúa qué tan bien estamos configurados. Y se apoya en módulos de consulta: qué fallas conocidas nos afectan y qué aplicaciones tenemos. EXPIA une todas las respuestas en una sola visión.
+**08 · Agentes y módulos (1:34)**
+Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.
 
-**09 · El camino al core (2:22)**
-Con todo eso conectado, EXPIA nos muestra lo que ningún reporte muestra: el camino que un atacante recorrería desde Internet, por la banca en línea, hasta el core bancario y nuestros clientes. Ve toda nuestra superficie de exposición, la explica con evidencia y la consolida en un solo mapa. Las decisiones las tomamos nosotros.
+**09 · Lo que ya hicimos (1:50)**
+Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.
 
-**10 · Cierre (2:44)**
+**10 · El camino al core (2:12)**
+Y trazamos rutas de ataque: ya lo hicimos en dominios no productivos expuestos a Internet. Esa es la visión: ver el camino que un atacante recorrería hasta el core y nuestros clientes, explicado y consolidado en un solo mapa. Las decisiones las tomamos nosotros.
+
+**11 · Lo que sigue (2:30)**
+Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.
+
+**12 · Cierre (2:46)**
 Tres minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.
 
 ---
+
+## Preguntas probables del jurado (respuestas cortas)
+- **¿Está en producción?** Está en construcción. Ya lo probamos con ejercicios reales: regulatorio de vulnerabilidades, excepciones, controles y rutas de ataque en dominios no productivos.
+- **¿Dónde corre? ¿Los datos salen de la organización?** *(Solo si preguntan)* Hoy algunos agentes corren en un ambiente local controlado; el siguiente paso es llevarlos a la plataforma.
+- **¿En qué se diferencia de una herramienta comercial?** No reemplaza herramientas: las conecta y cruza su información con el contexto de la organización.
+- **¿Qué pasa si la IA se equivoca?** EXPIA explica con evidencia y no ejecuta cambios. Las decisiones las toma el equipo.
+- **¿Por qué no prioriza?** Priorizar es tarea de Riesgos. EXPIA les entrega la superficie de exposición consolidada.
+- **¿Qué sigue?** Conectar el firewall y GRC, y ponerlo a disposición de las áreas de inteligencia y defensa.
 
 ## Fuentes (2026)
 - **Incidentes en banca**

@@ -6,7 +6,7 @@
    Dramaturgia:
    · El problema (Tres minutos → Vista aislada): suspenso. Dron grave, latido,
      tic-tac de reloj, golpes con el título e impacto al entrar al radar.
-   · La solución (Qué es EXPIA → El camino al core): calma. El reloj se
+   · La solución (Qué es EXPIA → Lo que sigue): calma. El reloj se
      apaga y entra una progresión cálida en modo mayor con un arpegio suave.
    · Cierre: una subida y un gran acorde mayor, luminoso: la organización
      está a salvo.
@@ -290,7 +290,7 @@ SX.sound = (() => {
 
   /* ---------- Por escena ---------- */
   const PART1 = ['world', 'money', 'race', 'ai', 'noise'];
-  const SOLUTION = ['what', 'agents', 'expia'];
+  const SOLUTION = ['what', 'agents', 'done', 'expia', 'next'];
   function scene(id) {
     if (!init()) return;
     if (ac.state === 'suspended') ac.resume();

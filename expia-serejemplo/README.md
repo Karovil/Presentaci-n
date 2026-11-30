@@ -11,7 +11,7 @@ después se llena de ruido, el ruido converge en EXPIA (sus fuentes, sus agentes
 ## Música
 Música de suspenso estilo tráiler, **generada en vivo por el navegador** (Web Audio): no hay archivos de audio ni licencias, y funciona sin conexión.
 - **El problema (01–06): suspenso.** Al pulsar *Iniciar*: dron grave, latido, tic-tac de reloj y golpes con el título; impacto al entrar al radar de la banca y luego un fondo bajo para hablar encima.
-- **La solución (07–09): calma.** El reloj se apaga y entra una progresión cálida en modo mayor con un arpegio suave.
+- **La solución (07–11): calma.** El reloj se apaga y entra una progresión cálida en modo mayor con un arpegio suave.
 - **Cierre: la organización, a salvo.** Una subida luminosa y un gran acorde mayor justo con "Hagamos de nuestra organización el ejemplo".
 
 `M` o el botón *Sonido* (arriba a la derecha) silencia o activa la música.
@@ -20,19 +20,23 @@ Música de suspenso estilo tráiler, **generada en vivo por el navegador** (Web 
 Pensada para **vicepresidentes**: sin términos técnicos y con foco en la **banca y el core bancario**.
 Habla de clientes, dinero, confianza y **exposición** de la organización. EXPIA no prioriza ni decide: muestra y consolida; las decisiones las toma el equipo.
 
-## Las 10 escenas (180 s)
+## Las 12 escenas (180 s)
+El problema (≈ 1:16) y la solución con lo que ya hicimos y lo que sigue (≈ 1:44).
+
 | # | Escena | s | Mensaje |
 |---|---|---|---|
 | 01 | Tres minutos | 10 | Tenemos 3 minutos. Un atacante necesita menos. |
-| 02 | La banca, en la mira | 22 | JPMorgan, BBVA y Nu, banca de Corea, TruStage… La puerta estaba abierta. |
-| 03 | Lo que cuesta | 14 | USD 6,29 M por incidente de seguridad en una entidad financiera; USD 3 M de rescate. |
-| 04 | La carrera | 18 | Atacan 7 días antes de la solución. ARTEX: usada desde agosto, alerta del FBI en noviembre. La solución llega después del ataque. |
-| 05 | El atacante ya automatizó | 16 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días (CrowdStrike). ¿Y nosotros? |
-| 06 | Vista aislada | 14 | Vemos el contexto de la organización de forma aislada. Nadie ve toda nuestra exposición. |
-| 07 | **Qué es EXPIA** | 24 | El primer orquestador de agentes de ciberseguridad. Se conecta a 8 fuentes. |
-| 08 | **Agentes y módulos** | 24 | Tres agentes (ARGUS, AEGIS, AGORA) y módulos de consulta de CVE y de aplicaciones. |
-| 09 | **El camino al core** | 22 | Ve · Explica · Consolida. Las decisiones las tomamos nosotros. |
-| 10 | Cierre | 16 | EXPIA la mantiene en el radar. **Hagamos de nuestra organización el ejemplo.** |
+| 02 | La banca, en la mira | 18 | JPMorgan, BBVA y Nu, banca de Corea, TruStage… La puerta estaba abierta. |
+| 03 | Lo que cuesta | 10 | USD 6,29 M por incidente de seguridad en una entidad financiera. |
+| 04 | La carrera | 14 | Atacan 7 días antes de la solución; con ARTEX la alerta llegó 3 meses tarde. |
+| 05 | El atacante ya automatizó | 12 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días. |
+| 06 | Vista aislada | 12 | Vemos el contexto de la organización de forma aislada. |
+| 07 | Qué es EXPIA | 18 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
+| 08 | Agentes y módulos | 16 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
+| 09 | Lo que ya hicimos | 22 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
+| 10 | El camino al core | 18 | Rutas de ataque ya trazadas en dominios no productivos. Ve · Explica · Consolida. |
+| 11 | Lo que sigue | 16 | Hoy probado → Firewall y GRC → otras áreas de inteligencia y defensa. |
+| 12 | Cierre | 14 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
 
 ## Controles
 - `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa · `M`: música

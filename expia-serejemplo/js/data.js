@@ -17,7 +17,7 @@ SX.scenes = [
     notes: 'Tenemos tres minutos. Un atacante necesita menos.',
   },
   {
-    id: 'world', type: 'world', name: 'La banca, en la mira', t: 22,
+    id: 'world', type: 'world', name: 'La banca, en la mira', t: 18,
     notes: 'Este es el radar de 2026 para la banca: JPMorgan, Visa y Mastercard en noviembre; BBVA y Nu aquí en Colombia; dieciséis entidades en Corea atacadas con inteligencia artificial. Un mismo patrón: la puerta estaba abierta.',
     events: [
       { a: -58, d: 0.64, c: 'red',    label: 'JPMorgan · Visa · Mastercard', sub: 'Datos de 16.000 clientes publicados · nov' },
@@ -33,8 +33,8 @@ SX.scenes = [
     line: 'Bancos distintos. Países distintos. Un mismo patrón: <b>la puerta estaba abierta</b>.',
   },
   {
-    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 14,
-    notes: 'Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera, y tres millones de rescate exigidos a la banca, más que a cualquier industria.',
+    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 10,
+    notes: 'Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.',
     k: 'Sector financiero · 2026',
     prefix: 'USD', value: 6.29, dec: 2, unit: 'M',
     big: 'cuesta en promedio un incidente de seguridad en una entidad financiera.',
@@ -43,8 +43,8 @@ SX.scenes = [
     tone: 'orange',
   },
   {
-    id: 'race', type: 'race', name: 'La carrera', t: 18,
-    notes: 'Es una carrera, y muchas veces la perdemos antes de empezar: los atacantes usan una falla una semana antes de que exista la solución. Pasó con ARTEX, una herramienta de ataque con inteligencia artificial: la usaron desde agosto y la alerta del FBI llegó en noviembre. La solución llega después del ataque.',
+    id: 'race', type: 'race', name: 'La carrera', t: 14,
+    notes: 'Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.',
     k: 'La carrera',
     att: { n: '7', u: 'días antes', l: 'de que exista la solución, los atacantes ya están usando la falla', src: 'Mandiant M-Trends 2026' },
     def: { n: '3', u: 'meses', l: 'usaron <b>ARTEX</b>, una herramienta de ataque con IA, antes de la alerta del FBI (agosto → noviembre)', src: 'FBI FLASH-20261113-001' },
@@ -52,8 +52,8 @@ SX.scenes = [
     line: 'Muchas veces, <b>la solución llega después del ataque.</b>',
   },
   {
-    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 16,
-    notes: 'Y ya automatizaron: en octubre, un orquestador de inteligencia artificial dirigió a sus agentes contra más de doscientas organizaciones en catorce países, en once días. Ellos usan agentes. ¿Y nosotros?',
+    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 12,
+    notes: 'Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?',
     stats: [
       { n: 200, pre: '+', l: 'organizaciones' },
       { n: 14,  l: 'países' },
@@ -67,8 +67,8 @@ SX.scenes = [
     line: 'Ellos ya trabajan con agentes de IA. <b>¿Y nosotros?</b>',
   },
   {
-    id: 'noise', type: 'noise', name: 'Vista aislada', t: 14,
-    notes: 'Y nosotros vemos la organización por partes: las vulnerabilidades en una herramienta, los controles en otra, los accesos en otra. Cada una muestra su pedazo, pero nadie ve la exposición completa de la organización.',
+    id: 'noise', type: 'noise', name: 'Vista aislada', t: 12,
+    notes: 'Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.',
     counts: [
       { n: 12, l: 'herramientas que no conversan' },
       { n: 8,  l: 'fuentes de exposición' },
@@ -78,8 +78,8 @@ SX.scenes = [
     line: 'Cada herramienta muestra su pedazo. Nadie ve <b>toda nuestra exposición</b>.',
   },
   {
-    id: 'what', type: 'hubSources', name: 'Qué es EXPIA', t: 24,
-    notes: 'Por eso construimos EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: se conecta a ello. Vulnerabilidades, controles CIS, excepciones a nuestras líneas base, el firewall, GRC, nuestros activos y quién tiene acceso. Todo en un solo lugar.',
+    id: 'what', type: 'hubSources', name: 'Qué es EXPIA', t: 18,
+    notes: 'Por eso estamos construyendo EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.',
     k: 'La solución',
     title: 'EXPIA',
     big: 'El primer <em>orquestador de agentes</em> de ciberseguridad de la organización.',
@@ -88,16 +88,16 @@ SX.scenes = [
       { l: 'Vulnerabilidades',   s: 'Qué está débil',              c: 'orange' },
       { l: 'Controles CIS',      s: 'Qué tan protegidos estamos',  c: 'green' },
       { l: 'Excepciones',        s: 'Qué riesgos aceptamos',       c: 'yellow' },
-      { l: 'Firewall',           s: 'Qué puertas están abiertas',  c: 'red' },
-      { l: 'GRC',                s: 'Cómo gestionamos el riesgo',  c: 'violet' },
+      { l: 'Firewall',           s: 'Próximamente · puertas abiertas', c: 'red', soon: true },
+      { l: 'GRC',                s: 'Próximamente · gestión del riesgo', c: 'violet', soon: true },
       { l: 'Activos',            s: 'Qué tenemos y qué es crítico', c: 'ink' },
       { l: 'Identidades',        s: 'Quién tiene acceso',          c: 'violet' },
       { l: 'Amenazas',           s: 'Qué se ataca en el mundo',    c: 'red' },
     ],
   },
   {
-    id: 'agents', type: 'hubAgents', name: 'Agentes y módulos', t: 24,
-    notes: 'Y funciona como un director de orquesta. Cada pregunta la reparte entre tres agentes especialistas: ARGUS revisa vulnerabilidades, AEGIS verifica controles y excepciones, AGORA evalúa qué tan bien estamos configurados. Y se apoya en módulos de consulta: qué fallas conocidas nos afectan y qué aplicaciones tenemos. EXPIA une todas las respuestas en una sola visión.',
+    id: 'agents', type: 'hubAgents', name: 'Agentes y módulos', t: 16,
+    notes: 'Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.',
     k: 'Cómo funciona',
     big: 'Un orquestador, <em>tres agentes</em> y módulos de consulta.',
     sub: 'EXPIA reparte cada pregunta entre sus agentes de IA y sus módulos de consulta, y une las respuestas en una sola visión.',
@@ -111,8 +111,21 @@ SX.scenes = [
     note: 'Agentes de IA y módulos de consulta · la decisión siempre es humana',
   },
   {
-    id: 'expia', type: 'expia', name: 'El camino al core', t: 22,
-    notes: 'Con todo eso conectado, EXPIA nos muestra lo que ningún reporte muestra: el camino que un atacante recorrería desde Internet, por la banca en línea, hasta el core bancario y nuestros clientes. Ve toda nuestra superficie de exposición, la explica con evidencia y la consolida en un solo mapa. Las decisiones las tomamos nosotros.',
+    id: 'done', type: 'done', name: 'Lo que ya hicimos', t: 22,
+    notes: 'Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.',
+    k: 'Lo que ya hicimos',
+    big: 'No es una idea. <em>Ya lo pusimos a prueba.</em>',
+    items: [
+      { l: 'Regulatorio de vulnerabilidades', s: 'Evaluamos el cumplimiento regulatorio de vulnerabilidades de un activo.', c: 'orange' },
+      { l: 'Excepciones bajo la lupa',        s: 'Revisamos si la justificación de cada control exceptuado por los administradores es válida.', c: 'yellow' },
+      { l: 'Controles que no se aplican',     s: 'Detectamos controles de la línea base que no están exceptuados y aun así no se cumplen.', c: 'green' },
+      { l: 'Exposición real del componente',  s: 'Cruzamos vulnerabilidades y controles para saber qué tan expuesto está.', c: 'cyan' },
+    ],
+    line: 'Lo que antes se revisaba por separado, <b>ahora se cruza</b>.',
+  },
+  {
+    id: 'expia', type: 'expia', name: 'El camino al core', t: 18,
+    notes: 'Y trazamos rutas de ataque: ya lo hicimos en dominios no productivos expuestos a Internet. Esa es la visión: ver el camino que un atacante recorrería hasta el core y nuestros clientes, explicado y consolidado en un solo mapa. Las decisiones las tomamos nosotros.',
     big: 'Nos muestra el camino que un atacante recorrería <em>hasta el core</em>.',
     chain: [
       { l: 'Internet',            s: 'Cualquier persona',        c: 'red' },
@@ -128,10 +141,22 @@ SX.scenes = [
       { k: '03', l: 'Consolida', s: 'el mapa y la información en un solo lugar' },
     ],
     decide: 'Las decisiones <b>las tomamos nosotros</b>.',
-    note: 'Caso ilustrativo',
+    proof: 'Ya trazamos rutas de ataque reales en dominios no productivos expuestos a Internet',
+    note: 'Ruta al core ilustrativa',
   },
   {
-    id: 'close', type: 'close', name: 'Cierre', t: 16,
+    id: 'next', type: 'next', name: 'Lo que sigue', t: 16,
+    notes: 'Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.',
+    k: 'Lo que sigue',
+    big: 'De un activo a <em>toda la organización</em>.',
+    steps: [
+      { when: 'Hoy',      l: 'Probado',          s: 'Vulnerabilidades · línea base · excepciones · rutas de ataque', state: 'done' },
+      { when: 'Próximo',  l: 'Firewall y GRC',   s: 'Más capacidad de análisis sobre la superficie de exposición', state: 'next' },
+      { when: 'Después',  l: 'Otras áreas',      s: 'Disponible para inteligencia y defensa', state: 'later' },
+    ],
+  },
+  {
+    id: 'close', type: 'close', name: 'Cierre', t: 14,
     notes: 'Tres minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.',
     a: 'En tres minutos el mundo no se detuvo.',
     b: 'Nuestra exposición tampoco.',

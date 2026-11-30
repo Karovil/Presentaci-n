@@ -69,9 +69,23 @@
       <div class="top-center">
         <p class="k">Lo que nos muestra</p>
         <h2 class="h2 h2--route">${d.big}</h2>
+        ${d.proof ? `<p class="proof"><i></i>${d.proof}</p>` : ''}
       </div>
       <div class="pillars" style="--n:${d.pillars.length}">${d.pillars.map((p) => `<div><i>${p.k}</i><b>${p.l}</b><span>${p.s}</span></div>`).join('')}<div class="pillars__decide"><span>${d.decide}</span></div></div>
       <p class="tag-note">${d.note}</p>`,
+    done: (d) => `
+      <div class="col col--wide">
+        <p class="k">${d.k}</p>
+        <h2 class="h2 h2--done">${d.big}</h2>
+        <ol class="wins">${d.items.map((it, i) => `<li style="--c:var(--${it.c})"><i>${String(i + 1).padStart(2, '0')}</i><div><b>${it.l}</b><span>${it.s}</span></div></li>`).join('')}</ol>
+        <p class="lead lead--s">${d.line}</p>
+      </div>`,
+    next: (d) => `
+      <div class="col col--wide">
+        <p class="k">${d.k}</p>
+        <h2 class="h2 h2--done">${d.big}</h2>
+        <div class="road">${d.steps.map((st) => `<div class="road__step is-${st.state}"><i>${st.when}</i><b>${st.l}</b><span>${st.s}</span></div>`).join('')}</div>
+      </div>`,
     close: (d) => `
       <div class="center">
         <p class="lead r">${d.a}</p>
@@ -109,6 +123,8 @@
     what()   { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.34, dim: 0.45 }); RD.showEvents(false); RD.collapseNoise('hub'); RD.showChain(false); hubs(1, 0); },
     agents() { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.34, dim: 0.45 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); hubs(0.16, 1); },
     expia()  { RD.view({ cx: 0.5, cy: 0.5, r: narrow() ? 0.42 : 0.44, dim: 0.5 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(true); hubs(0, 0); },
+    done()   { RD.view(side({ cx: 0.82, cy: 0.52, r: 0.36, dim: 0.35 })); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); RD.soon(false); hubs(0.3, 0.3); },
+    next()   { RD.view(side({ cx: 0.75, cy: 0.53, r: 0.28, dim: 0.45 })); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); RD.soon(true); hubs(1, 0); },
     close()  { RD.view({ cx: 0.5, cy: 0.5, r: 0.44, dim: 0.6 }); RD.showEvents(false, 'faint'); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
   };
 
@@ -177,6 +193,7 @@
     elNum.textContent = `${String(i + 1).padStart(2, '0')} / ${S.length}`;
     notes.textContent = S[i].notes;
     [...pace.children].forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); if (k !== i) b.style.setProperty('--p', k < i ? 1 : 0); });
+    if (S[i].id !== 'next') RD.soon(false);
     radarFor[S[i].id]();
     SX.sound.scene(S[i].id);
     countUp(secs[i]);
