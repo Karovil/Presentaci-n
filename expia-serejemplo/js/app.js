@@ -13,7 +13,7 @@
     hook: (d) => `
       <div class="center">
         <p class="k">EXPIA</p>
-        <h1 class="mega"><span class="r">Tenemos</span> <span class="r">3 minutos.</span></h1>
+        <h1 class="mega"><span class="r">Tenemos</span> <span class="r">5 minutos.</span></h1>
         <p class="lead r">Un atacante necesita menos.</p>
       </div>`,
     world: (d) => `
@@ -146,7 +146,7 @@
     });
   }
 
-  /* ---------- Reloj de 3 minutos ---------- */
+  /* ---------- Reloj de 5 minutos ---------- */
   const elClock = document.querySelector('[data-clock]');
   const ring = document.querySelector('.live__ring circle.fill');
   const CIRC = 2 * Math.PI * 15;

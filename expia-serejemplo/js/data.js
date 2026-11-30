@@ -5,19 +5,19 @@
 
    Todo el texto visible está aquí. Para cambiar un mensaje, edita solo
    este archivo. `t` = segundos asignados a la escena en modo automático
-   (la suma es 180). `notes` = lo que dice quien presenta.
+   (la suma es 300). `notes` = lo que dice quien presenta.
    ========================================================================== */
 window.SX = window.SX || {};
 
-SX.total = 180;
+SX.total = 300;
 
 SX.scenes = [
   {
-    id: 'hook', type: 'hook', name: 'Tres minutos', t: 10,
-    notes: 'Tenemos tres minutos. Un atacante necesita menos.',
+    id: 'hook', type: 'hook', name: 'Cinco minutos', t: 16,
+    notes: 'Tenemos cinco minutos. Un atacante necesita menos.',
   },
   {
-    id: 'world', type: 'world', name: 'La banca, en la mira', t: 18,
+    id: 'world', type: 'world', name: 'La banca, en la mira', t: 30,
     notes: 'Este es el radar de 2026 para la banca: JPMorgan, Visa y Mastercard en noviembre; BBVA y Nu aquí en Colombia; dieciséis entidades en Corea atacadas con inteligencia artificial. Un mismo patrón: la puerta estaba abierta.',
     events: [
       { a: -58, d: 0.64, c: 'red',    label: 'JPMorgan · Visa · Mastercard', sub: 'Datos de 16.000 clientes publicados · nov' },
@@ -33,7 +33,7 @@ SX.scenes = [
     line: 'Bancos distintos. Países distintos. Un mismo patrón: <b>la puerta estaba abierta</b>.',
   },
   {
-    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 10,
+    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 17,
     notes: 'Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.',
     k: 'Sector financiero · 2026',
     prefix: 'USD', value: 6.29, dec: 2, unit: 'M',
@@ -43,7 +43,7 @@ SX.scenes = [
     tone: 'orange',
   },
   {
-    id: 'race', type: 'race', name: 'La carrera', t: 14,
+    id: 'race', type: 'race', name: 'La carrera', t: 23,
     notes: 'Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.',
     k: 'La carrera',
     att: { n: '7', u: 'días antes', l: 'de que exista la solución, los atacantes ya están usando la falla', src: 'Mandiant M-Trends 2026' },
@@ -52,7 +52,7 @@ SX.scenes = [
     line: 'Muchas veces, <b>la solución llega después del ataque.</b>',
   },
   {
-    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 12,
+    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 20,
     notes: 'Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?',
     stats: [
       { n: 200, pre: '+', l: 'organizaciones' },
@@ -67,7 +67,7 @@ SX.scenes = [
     line: 'Ellos ya trabajan con agentes de IA. <b>¿Y nosotros?</b>',
   },
   {
-    id: 'noise', type: 'noise', name: 'Vista aislada', t: 12,
+    id: 'noise', type: 'noise', name: 'Vista aislada', t: 20,
     notes: 'Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.',
     counts: [
       { n: 12, l: 'herramientas que no conversan' },
@@ -78,7 +78,7 @@ SX.scenes = [
     line: 'Cada herramienta muestra su pedazo. Nadie ve <b>toda nuestra exposición</b>.',
   },
   {
-    id: 'what', type: 'hubSources', name: 'Qué es EXPIA', t: 18,
+    id: 'what', type: 'hubSources', name: 'Qué es EXPIA', t: 30,
     notes: 'Por eso estamos construyendo EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.',
     k: 'La solución',
     title: 'EXPIA',
@@ -96,7 +96,7 @@ SX.scenes = [
     ],
   },
   {
-    id: 'agents', type: 'hubAgents', name: 'Agentes y módulos', t: 16,
+    id: 'agents', type: 'hubAgents', name: 'Agentes y módulos', t: 27,
     notes: 'Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.',
     k: 'Cómo funciona',
     big: 'Un orquestador, <em>tres agentes</em> y módulos de consulta.',
@@ -111,7 +111,7 @@ SX.scenes = [
     note: 'Agentes de IA y módulos de consulta · la decisión siempre es humana',
   },
   {
-    id: 'done', type: 'done', name: 'Lo que ya hicimos', t: 22,
+    id: 'done', type: 'done', name: 'Lo que ya hicimos', t: 37,
     notes: 'Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.',
     k: 'Lo que ya hicimos',
     big: 'No es una idea. <em>Ya lo pusimos a prueba.</em>',
@@ -124,7 +124,7 @@ SX.scenes = [
     line: 'Lo que antes se revisaba por separado, <b>ahora se cruza</b>.',
   },
   {
-    id: 'expia', type: 'expia', name: 'El camino al core', t: 18,
+    id: 'expia', type: 'expia', name: 'El camino al core', t: 30,
     notes: 'Y trazamos rutas de ataque: ya lo hicimos en dominios no productivos expuestos a Internet. Esa es la visión: ver el camino que un atacante recorrería hasta el core y nuestros clientes, explicado y consolidado en un solo mapa. Las decisiones las tomamos nosotros.',
     big: 'Nos muestra el camino que un atacante recorrería <em>hasta el core</em>.',
     chain: [
@@ -145,7 +145,7 @@ SX.scenes = [
     note: 'Ruta al core ilustrativa',
   },
   {
-    id: 'next', type: 'next', name: 'Lo que sigue', t: 16,
+    id: 'next', type: 'next', name: 'Lo que sigue', t: 27,
     notes: 'Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.',
     k: 'Lo que sigue',
     big: 'De un activo a <em>toda la organización</em>.',
@@ -156,9 +156,9 @@ SX.scenes = [
     ],
   },
   {
-    id: 'close', type: 'close', name: 'Cierre', t: 14,
-    notes: 'Tres minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.',
-    a: 'En tres minutos el mundo no se detuvo.',
+    id: 'close', type: 'close', name: 'Cierre', t: 23,
+    notes: 'Cinco minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.',
+    a: 'En cinco minutos el mundo no se detuvo.',
     b: 'Nuestra exposición tampoco.',
     c: 'EXPIA la mantiene en el radar.',
     ask: 'Hagamos de nuestra organización <em>el ejemplo</em>.',

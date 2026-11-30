@@ -1,7 +1,7 @@
-# Guion · EXPIA en el radar (≤ 3:00)
+# Guion · EXPIA en el radar (≤ 5:00)
 
 **Audiencia:** vicepresidentes. Lenguaje de negocio, sin tecnicismos.
-**Estructura:** el mundo y la banca (≈ 1:16) → **EXPIA, la solución** (≈ 1:44): qué es, cómo orquesta agentes, lo que ya hicimos y lo que sigue.
+**Estructura:** el mundo y la banca (≈ 2:06) → **EXPIA, la solución** (≈ 2:54): qué es, cómo orquesta agentes, lo que ya hicimos y lo que sigue.
 
 ## Qué decir de EXPIA (en simple)
 - **Qué es:** el primer orquestador de agentes de ciberseguridad de la organización.
@@ -9,41 +9,41 @@
 - **Cómo funciona:** como un director de orquesta. Reparte cada pregunta entre tres agentes especialistas (ARGUS, AEGIS, AGORA) y módulos de consulta (CVE y aplicaciones), y une sus respuestas.
 - **Qué entrega:** la superficie de exposición completa: el camino que un atacante recorrería hasta el core, explicado y consolidado en un solo mapa. No prioriza ni decide: las decisiones las tomamos nosotros.
 
-**01 · Tres minutos (0:00)**
-Tenemos tres minutos. Un atacante necesita menos.
+**01 · Cinco minutos (0:00)**
+Tenemos cinco minutos. Un atacante necesita menos.
 
-**02 · La banca, en la mira (0:10)**
+**02 · La banca, en la mira (0:16)**
 Este es el radar de 2026 para la banca: JPMorgan, Visa y Mastercard en noviembre; BBVA y Nu aquí en Colombia; dieciséis entidades en Corea atacadas con inteligencia artificial. Un mismo patrón: la puerta estaba abierta.
 
-**03 · Lo que cuesta (0:28)**
+**03 · Lo que cuesta (0:46)**
 Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.
 
-**04 · La carrera (0:38)**
+**04 · La carrera (1:03)**
 Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.
 
-**05 · El atacante ya automatizó (0:52)**
+**05 · El atacante ya automatizó (1:26)**
 Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?
 
-**06 · Vista aislada (1:04)**
+**06 · Vista aislada (1:46)**
 Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.
 
-**07 · Qué es EXPIA (1:16)**
+**07 · Qué es EXPIA (2:06)**
 Por eso estamos construyendo EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
 
-**08 · Agentes y módulos (1:34)**
+**08 · Agentes y módulos (2:36)**
 Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.
 
-**09 · Lo que ya hicimos (1:50)**
+**09 · Lo que ya hicimos (3:03)**
 Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.
 
-**10 · El camino al core (2:12)**
+**10 · El camino al core (3:40)**
 Y trazamos rutas de ataque: ya lo hicimos en dominios no productivos expuestos a Internet. Esa es la visión: ver el camino que un atacante recorrería hasta el core y nuestros clientes, explicado y consolidado en un solo mapa. Las decisiones las tomamos nosotros.
 
-**11 · Lo que sigue (2:30)**
+**11 · Lo que sigue (4:10)**
 Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.
 
-**12 · Cierre (2:46)**
-Tres minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.
+**12 · Cierre (4:37)**
+Cinco minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.
 
 ---
 

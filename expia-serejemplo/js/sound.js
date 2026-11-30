@@ -4,7 +4,7 @@
    ni conexión necesaria.
 
    Dramaturgia:
-   · El problema (Tres minutos → Vista aislada): suspenso. Dron grave, latido,
+   · El problema (Cinco minutos → Vista aislada): suspenso. Dron grave, latido,
      tic-tac de reloj, golpes con el título e impacto al entrar al radar.
    · La solución (Qué es EXPIA → Lo que sigue): calma. El reloj se
      apaga y entra una progresión cálida en modo mayor con un arpegio suave.
@@ -304,11 +304,11 @@ SX.sound = (() => {
       riserStop(t); calmStop(t, 1);
       droneStart(t);
       droneTo(t, 0.22, 140, 0.1);
-      droneTo(t + 0.1, 0.22, 650, 9);
+      droneTo(t + 0.1, 0.22, 650, 14);
       tickLevel = 0.08; heart = true;
-      braam(t + 0.4, 0.8);        // "Tenemos 3 minutos."
+      braam(t + 0.4, 0.8);        // "Tenemos 5 minutos."
       braam(t + 1.9, 1);          // "Un atacante necesita menos."
-      riserStart(t + 4, 6);
+      riserStart(t + 7, 8);
       return;
     }
     riserStop(t);

@@ -1,10 +1,10 @@
-# EXPIA · En el radar — presentación de 3 minutos
+# EXPIA · En el radar — presentación de 5 minutos
 
 Abrir `expia-serejemplo/index.html` en Google Chrome (no requiere servidor ni conexión).
 Es independiente de `expia/` (la experiencia completa de 39 escenas) y de la raíz del repositorio.
 
 ## La idea
-Una presentación que **es un reloj**: al iniciar, arriba a la derecha corre un cronómetro de 3:00.
+Una presentación que **es un reloj**: al iniciar, arriba a la derecha corre un cronómetro de 5:00.
 Todo sucede sobre **un radar persistente**: primero detecta los incidentes de 2026 en la banca,
 después se llena de ruido, el ruido converge en EXPIA (sus fuentes, sus agentes y sus módulos) y al final aparece la ruta hasta el core.
 
@@ -20,28 +20,28 @@ Música de suspenso estilo tráiler, **generada en vivo por el navegador** (Web 
 Pensada para **vicepresidentes**: sin términos técnicos y con foco en la **banca y el core bancario**.
 Habla de clientes, dinero, confianza y **exposición** de la organización. EXPIA no prioriza ni decide: muestra y consolida; las decisiones las toma el equipo.
 
-## Las 12 escenas (180 s)
-El problema (≈ 1:16) y la solución con lo que ya hicimos y lo que sigue (≈ 1:44).
+## Las 12 escenas (300 s)
+El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 2:54).
 
 | # | Escena | s | Mensaje |
 |---|---|---|---|
-| 01 | Tres minutos | 10 | Tenemos 3 minutos. Un atacante necesita menos. |
-| 02 | La banca, en la mira | 18 | JPMorgan, BBVA y Nu, banca de Corea, TruStage… La puerta estaba abierta. |
-| 03 | Lo que cuesta | 10 | USD 6,29 M por incidente de seguridad en una entidad financiera. |
-| 04 | La carrera | 14 | Atacan 7 días antes de la solución; con ARTEX la alerta llegó 3 meses tarde. |
-| 05 | El atacante ya automatizó | 12 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días. |
-| 06 | Vista aislada | 12 | Vemos el contexto de la organización de forma aislada. |
-| 07 | Qué es EXPIA | 18 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
-| 08 | Agentes y módulos | 16 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
-| 09 | Lo que ya hicimos | 22 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
-| 10 | El camino al core | 18 | Rutas de ataque ya trazadas en dominios no productivos. Ve · Explica · Consolida. |
-| 11 | Lo que sigue | 16 | Hoy probado → Firewall y GRC → otras áreas de inteligencia y defensa. |
-| 12 | Cierre | 14 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
+| 01 | Cinco minutos | 16 | Tenemos 5 minutos. Un atacante necesita menos. |
+| 02 | La banca, en la mira | 30 | JPMorgan, BBVA y Nu, banca de Corea, TruStage… La puerta estaba abierta. |
+| 03 | Lo que cuesta | 17 | USD 6,29 M por incidente de seguridad en una entidad financiera. |
+| 04 | La carrera | 23 | Atacan 7 días antes de la solución; con ARTEX la alerta llegó 3 meses tarde. |
+| 05 | El atacante ya automatizó | 20 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días. |
+| 06 | Vista aislada | 20 | Vemos el contexto de la organización de forma aislada. |
+| 07 | Qué es EXPIA | 30 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
+| 08 | Agentes y módulos | 27 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
+| 09 | Lo que ya hicimos | 37 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
+| 10 | El camino al core | 30 | Rutas de ataque ya trazadas en dominios no productivos. Ve · Explica · Consolida. |
+| 11 | Lo que sigue | 27 | Hoy probado → Firewall y GRC → otras áreas de inteligencia y defensa. |
+| 12 | Cierre | 23 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
 
 ## Controles
 - `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa · `M`: música
 - `N`: mostrar el guion de la escena (notas del presentador)
-- `A`: modo automático (cada escena dura su tiempo asignado; total 3:00)
+- `A`: modo automático (cada escena dura su tiempo asignado; total 5:00)
 - `R`: reiniciar el reloj · `#N` en la URL salta a la escena N
 - La barra inferior muestra el presupuesto de tiempo de cada escena y se llena mientras hablas.
 
