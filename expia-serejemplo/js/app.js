@@ -81,11 +81,21 @@
       </div>
       <p class="tag-note">${d.note}</p>`,
     expia: (d) => `
+      <canvas class="pipe" aria-hidden="true"></canvas>
+      <div class="pipe-head">
+        <p class="k">${d.pipeK}</p>
+        <h2 class="h2 h2--route">${d.pipeBig}</h2>
+      </div>
+      <div class="pipe-io">
+        <div><span>Señales que entran</span><b data-pin>0</b></div>
+        <div><span>Descartadas · fusionadas</span><b data-pdrop>0</b></div>
+        <div><span>Contextos construidos</span><b data-pout>0</b></div>
+      </div>
       <div class="top-center">
         <p class="k">Lo que nos muestra</p>
         <h2 class="h2 h2--route">${d.big}</h2>
-        ${d.proof ? `<p class="proof"><i></i>${d.proof}</p>` : ''}
       </div>
+      ${d.proof ? `<p class="proof"><i></i>${d.proof}</p>` : ''}
       <div class="pillars" style="--n:${d.pillars.length}">${d.pillars.map((p) => `<div><i>${p.k}</i><b>${p.l}</b><span>${p.s}</span></div>`).join('')}<div class="pillars__decide"><span>${d.decide}</span></div></div>
       <p class="tag-note">${d.note}</p>`,
     done: (d) => `
@@ -137,7 +147,7 @@
     noise()  { RD.view({ cx: 0.5, cy: 0.52, r: 0.42, dim: 0.85 }); RD.showEvents(false); RD.showNoise(1); RD.showChain(false); hubs(0, 0); },
     what()   { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.34, dim: 0.45 }); RD.showEvents(false); RD.collapseNoise('hub'); RD.showChain(false); hubs(1, 0); },
     agents() { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.34, dim: 0.45 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); hubs(0.16, 1); },
-    expia()  { RD.view({ cx: 0.5, cy: 0.5, r: narrow() ? 0.42 : 0.44, dim: 0.5 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(true); hubs(0, 0); },
+    expia()  { RD.view({ cx: 0.5, cy: 0.5, r: narrow() ? 0.42 : 0.44, dim: secs[idx].classList.contains('is-pipe') ? 0.14 : 0.5 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(!secs[idx].classList.contains('is-pipe')); hubs(0, 0); },
     done()   { RD.view(side({ cx: 0.82, cy: 0.52, r: 0.36, dim: 0.35 })); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); RD.soon(false); hubs(0.3, 0.3); },
     next()   { RD.view(side({ cx: 0.75, cy: 0.53, r: 0.28, dim: 0.45 })); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); RD.soon(true); hubs(1, 0); },
     close()  { RD.view({ cx: 0.5, cy: 0.5, r: 0.44, dim: 0.6 }); RD.showEvents(false, 'faint'); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
@@ -209,8 +219,10 @@
     notes.textContent = S[i].notes;
     [...pace.children].forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); if (k !== i) b.style.setProperty('--p', k < i ? 1 : 0); });
     if (S[i].id !== 'next') RD.soon(false);
+    if (S[i].type === 'expia') secs[i].classList.add('is-pipe');
     radarFor[S[i].id]();
     if (S[i].type === 'maze') SX.maze.start(secs[i]); else SX.maze.stop();
+    if (S[i].type === 'expia') startPipe(secs[i]); else { SX.pipe.stop(); secs.forEach((x) => x.classList.remove('is-pipe')); }
     SX.sound.scene(S[i].id);
     countUp(secs[i]);
     if (S[i].id === 'close' && t0 !== null && !stopped) stopped = performance.now();
@@ -227,7 +239,20 @@
     go(0);
   }
 
-  const next = () => { if (t0 === null) return start(); if (performance.now() > lock) go(idx + 1); };
+  /* El camino al core: primero muchas fuentes se normalizan; después nace el grafo */
+  function startPipe(sec) {
+    SX.pipe.start(sec, () => {
+      if (secs[idx] !== sec) return;
+      sec.classList.remove('is-pipe');
+      radarFor.expia();
+    });
+  }
+  const next = () => {
+    if (t0 === null) return start();
+    if (performance.now() <= lock) return;
+    if (SX.pipe.busy) { SX.pipe.skip(); lock = performance.now() + 900; return; }   // avanzar adelanta el grafo
+    go(idx + 1);
+  };
   const prev = () => { if (performance.now() > lock) go(idx - 1); };
 
   function schedule() {

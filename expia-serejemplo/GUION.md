@@ -37,7 +37,7 @@ Funciona como un director de orquesta: reparte cada pregunta entre tres agentes,
 Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.
 
 **10 · El camino al core (3:40)**
-Y trazamos rutas de ataque: ya lo hicimos en dominios no productivos expuestos a Internet. Esa es la visión: ver el camino que un atacante recorrería hasta el core y nuestros clientes, explicado y consolidado en un solo mapa. Las decisiones las tomamos nosotros.
+Todo entra a EXPIA, de muchas fuentes y en muchos formatos. Lo filtramos, lo normalizamos, lo emparejamos con cada activo, lo relacionamos y lo fusionamos. Y de ahí nace un solo grafo: el camino que un atacante recorrería hasta el core y nuestros clientes. Ya trazamos rutas así en dominios no productivos expuestos a Internet. Las decisiones las tomamos nosotros.
 
 **11 · Lo que sigue (4:10)**
 Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.

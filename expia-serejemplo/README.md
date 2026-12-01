@@ -34,7 +34,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 | 07 | Qué es EXPIA | 30 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
 | 08 | Agentes y módulos | 27 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
 | 09 | Lo que ya hicimos | 37 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
-| 10 | El camino al core | 30 | Rutas de ataque ya trazadas en dominios no productivos. Ve · Explica · Consolida. |
+| 10 | El camino al core | 30 | Primero, muchas fuentes se filtran, normalizan y conectan; de ahí nace el grafo de ataque. Ve · Explica · Consolida. |
 | 11 | Lo que sigue | 27 | Hoy probado → Firewall y GRC → otras áreas de inteligencia y defensa. |
 | 12 | Cierre | 23 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
 
@@ -42,6 +42,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 - `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa · `M`: música
 - `N`: mostrar el guion de la escena (notas del presentador)
 - `A`: modo automático (cada escena dura su tiempo asignado; total 5:00)
+- En la escena 10, avanzar durante la normalización adelanta el grafo
 - `R`: reiniciar el reloj · `#N` en la URL salta a la escena N
 - La barra inferior muestra el presupuesto de tiempo de cada escena y se llena mientras hablas.
 
@@ -50,6 +51,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 - `js/radar.js` — el radar (lienzo): barrido, incidentes, ruido, agentes y ruta
 - `js/sound.js` — música de suspenso (Web Audio)
 - `js/maze.js` — el laberinto del atacante (escena 04)
+- `js/pipe.js` — de muchas fuentes a un solo grafo (primera fase de la escena 10)
 - `js/app.js` — escenas, reloj, contadores y navegación
 - `css/styles.css` — identidad visual de EXPIA
 - `GUION.md` — guion completo y fuentes
