@@ -34,7 +34,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 | 07 | Qué es EXPIA | 30 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
 | 08 | Agentes y módulos | 27 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
 | 09 | Lo que ya hicimos | 37 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
-| 10 | El camino al core | 30 | Primero, muchas fuentes se filtran, normalizan y conectan; de ahí nace el grafo de ataque. Ve · Explica · Consolida. |
+| 10 | El camino al core | 30 | Primero, señales de muchas fuentes se filtran, normalizan y organizan (solo puntos, sin radar de fondo); de ahí nace el grafo de ataque. Ve · Explica · Consolida. |
 | 11 | Lo que sigue | 27 | Hoy probado → Firewall y GRC → otras áreas de inteligencia y defensa. |
 | 12 | Cierre | 23 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
 

@@ -125,8 +125,6 @@ SX.scenes = [
   {
     id: 'expia', type: 'expia', name: 'El camino al core', t: 30,
     notes: 'Todo entra a EXPIA, de muchas fuentes y en muchos formatos. Lo filtramos, lo normalizamos, lo emparejamos con cada activo, lo relacionamos y lo fusionamos. Y de ahí nace un solo grafo: el camino que un atacante recorrería hasta el core y nuestros clientes. Ya trazamos rutas así en dominios no productivos expuestos a Internet. Las decisiones las tomamos nosotros.',
-    pipeK: 'De muchas fuentes a un solo grafo',
-    pipeBig: 'Todo entra. <em>EXPIA lo normaliza y lo conecta.</em>',
     big: 'Nos muestra el camino que un atacante recorrería <em>hasta el core</em>.',
     chain: [
       { l: 'Internet',            s: 'Cualquier persona',        c: 'red' },

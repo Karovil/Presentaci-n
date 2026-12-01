@@ -74,7 +74,8 @@ SX.radar = (() => {
     sources: { items: [], show: 0, tshow: 0, t0: 0, r: 0.82, kind: 'source' },
     agents:  { items: [], show: 0, tshow: 0, t0: 0, r: 0.46, kind: 'agent' },
   };
-  let core = 0, tcore = 0, soonHl = 0, tsoonHl = 0;
+  let core = 0, tcore = 0, soonHl = 0, tsoonHl = 0, bareK = 0, tbare = 0;
+  function bare(on) { tbare = on ? 1 : 0; }
   function soon(on) { tsoonHl = on ? 1 : 0; }
   function setHub(key, list) {
     const h = hubs[key], n = list.length, off = key === 'agents' ? -90 : -90 + 180 / n;
@@ -132,7 +133,8 @@ SX.radar = (() => {
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
-    const cx = W * v.cx, cy = H * v.cy, R = Math.min(W, H) * v.r, D = v.dim;
+    bareK = lerp(bareK, tbare, Math.min(1, dt * 2.5));
+    const cx = W * v.cx, cy = H * v.cy, R = Math.min(W, H) * v.r, D = v.dim * (1 - bareK);   // sin fondo: solo el grafo
     const P = (x, y) => [cx + x * R, cy + y * R];
 
     /* Halo */
@@ -388,5 +390,5 @@ SX.radar = (() => {
   addEventListener('resize', resize);
   requestAnimationFrame(frame);
 
-  return { view, soon, setEvents, showEvents, makeNoise, showNoise, collapseNoise, setHub, showHub, setChain, showChain, ping, set speed(s) { speed = s; } };
+  return { view, soon, bare, setEvents, showEvents, makeNoise, showNoise, collapseNoise, setHub, showHub, setChain, showChain, ping, set speed(s) { speed = s; } };
 })();

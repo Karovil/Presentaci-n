@@ -82,15 +82,6 @@
       <p class="tag-note">${d.note}</p>`,
     expia: (d) => `
       <canvas class="pipe" aria-hidden="true"></canvas>
-      <div class="pipe-head">
-        <p class="k">${d.pipeK}</p>
-        <h2 class="h2 h2--route">${d.pipeBig}</h2>
-      </div>
-      <div class="pipe-io">
-        <div><span>Señales que entran</span><b data-pin>0</b></div>
-        <div><span>Descartadas · fusionadas</span><b data-pdrop>0</b></div>
-        <div><span>Contextos construidos</span><b data-pout>0</b></div>
-      </div>
       <div class="top-center">
         <p class="k">Lo que nos muestra</p>
         <h2 class="h2 h2--route">${d.big}</h2>
@@ -220,6 +211,7 @@
     [...pace.children].forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); if (k !== i) b.style.setProperty('--p', k < i ? 1 : 0); });
     if (S[i].id !== 'next') RD.soon(false);
     if (S[i].type === 'expia') secs[i].classList.add('is-pipe');
+    RD.bare(S[i].type === 'expia');
     radarFor[S[i].id]();
     if (S[i].type === 'maze') SX.maze.start(secs[i]); else SX.maze.stop();
     if (S[i].type === 'expia') startPipe(secs[i]); else { SX.pipe.stop(); secs.forEach((x) => x.classList.remove('is-pipe')); }

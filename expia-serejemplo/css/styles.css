@@ -227,21 +227,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .road__step.is-later b { color: var(--ink-2); }
 
 .scene--next .col--wide { max-width: min(680px, 44vw); }
-.proof { position: absolute; left: var(--pad); bottom: 186px; display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px; border: 1px solid rgba(61, 220, 151, 0.45); border-radius: 30px; background: rgba(5, 7, 11, 0.85); font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; color: var(--green); }
-.proof i { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+.proof { position: absolute; left: var(--pad); top: 84px; display: flex; align-items: flex-start; gap: 8px; max-width: 240px; padding: 8px 12px; border: 1px solid rgba(61, 220, 151, 0.35); border-radius: 8px; background: rgba(5, 7, 11, 0.85); font-family: var(--mono); font-size: 10px; line-height: 1.45; letter-spacing: 0.04em; color: var(--green); }
+.proof i { flex: none; margin-top: 4px; width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
 
 /* El camino al core en dos fases: primero la normalización, luego el grafo */
 canvas.pipe { position: absolute; inset: 0; width: 100%; height: 100%; }
-.pipe-head { position: absolute; top: 84px; left: 0; right: 0; text-align: center; }
-.pipe-head .h2 { margin: 0 auto; max-width: 30ch; }
-.pipe-io { position: absolute; left: var(--pad); right: var(--pad); bottom: 64px; display: flex; justify-content: center; gap: clamp(24px, 6vw, 90px); }
-.pipe-io div { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.pipe-io span { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-.pipe-io b { font-size: clamp(22px, 2.4vw, 32px); font-weight: 500; font-variant-numeric: tabular-nums; }
-.pipe-io div:nth-child(2) b { color: var(--muted); }
-.pipe-io div:nth-child(3) b { color: var(--cyan); }
-.scene--expia.is-active > .pipe-head, .scene--expia.is-active > .pipe-io { transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
-.scene--expia.is-active:not(.is-pipe) > .pipe-head, .scene--expia.is-active:not(.is-pipe) > .pipe-io { opacity: 0; }
 .scene--expia.is-active.is-pipe > .top-center, .scene--expia.is-active.is-pipe > .pillars, .scene--expia.is-active.is-pipe > .proof, .scene--expia.is-active.is-pipe > .tag-note { opacity: 0; transition: opacity 0.3s; }
 .scene--expia.is-active:not(.is-pipe) > .top-center { transition: opacity 0.9s var(--ease) 0.6s; }
 .scene--expia.is-active:not(.is-pipe) > .proof { transition: opacity 0.9s var(--ease) 2.4s; }
@@ -305,9 +295,7 @@ canvas.maze { position: absolute; inset: 0; width: 100%; height: 100%; }
   .pillars div { padding: 10px 12px; }
   .pillars div:not(.pillars__decide) span { display: none; }
   .road { grid-template-columns: 1fr; }
-  .proof { bottom: 262px; right: var(--pad); font-size: 10px; }
-  .pipe-head { top: 120px; padding: 0 var(--pad); }
-  .pipe-io span { font-size: 8px; }
+  .proof { top: auto; bottom: 262px; right: var(--pad); max-width: none; }
   .wins span { font-size: 12px; }
   .pillars .pillars__decide { grid-column: 1 / -1; }
   .stats { gap: 18px; }

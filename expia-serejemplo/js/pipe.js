@@ -18,11 +18,9 @@ SX.pipe = (() => {
   const CYAN = [94, 226, 255], NORM = [200, 212, 236], GREEN = [61, 220, 151], RED = [255, 69, 88];
   const N = STAGES.length, LANES = 7, DURATION = 11.5;
   const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${Math.max(0, Math.min(1, a))})`;
-  const MONO = '"IBM Plex Mono", ui-monospace, monospace';
 
   let el, cv, ctx, W = 0, H = 0, dpr = 1, raf = 0, on = false;
   let parts = [], gates = [], ctxs = [], stats, t0 = 0, last = 0, phase = 'flow', mergeT = 0, done = null;
-  let elIn, elDrop, elOut;
   // Geometría
   let SX0, SY0, SY1, G0, G1, MID, BAND, END;
 
@@ -32,9 +30,9 @@ SX.pipe = (() => {
     cv.width = W * dpr; cv.height = H * dpr;
     cv.style.width = W + 'px'; cv.style.height = H + 'px';
     const narrow = W < 860;
-    SX0 = narrow ? 112 : Math.max(150, W * 0.13);
-    SY0 = H * 0.25; SY1 = H * 0.8;
-    G0 = SX0 + (narrow ? 30 : W * 0.08); G1 = W * (narrow ? 0.8 : 0.82);
+    SX0 = narrow ? 24 : Math.max(60, W * 0.06);
+    SY0 = H * 0.18; SY1 = H * 0.84;
+    G0 = SX0 + (narrow ? 40 : W * 0.1); G1 = W * (narrow ? 0.8 : 0.84);
     MID = (SY0 + SY1) / 2; BAND = (SY1 - SY0) * 0.42;
     END = W * (narrow ? 0.9 : 0.9);
   }
@@ -89,15 +87,11 @@ SX.pipe = (() => {
     }
 
     // Fuentes: muchas, cada una con su color
-    ctx.font = `400 ${W < 860 ? 8 : 10}px ${MONO}`;
-    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-    SOURCES.forEach((name, i) => {
+    SOURCES.forEach((_, i) => {
       const y = srcY(i), c = PALETTE[i % PALETTE.length];
       const k = Math.max(0, Math.min(1, srcIn * 2 - i / SOURCES.length)) * alpha;
       ctx.fillStyle = rgba(c, 0.9 * k);
       ctx.beginPath(); ctx.arc(SX0 + 4, y, 2.4, 0, 7); ctx.fill();
-      ctx.fillStyle = rgba([164, 175, 196], 0.9 * k);
-      ctx.fillText(name.toUpperCase(), SX0 - 6, y);
     });
 
     // Compuertas
@@ -115,16 +109,6 @@ SX.pipe = (() => {
         ctx.fillStyle = rgba(CYAN, (0.15 + g.act * 0.6) * g.k * alpha);
         ctx.fillRect(x - 3, y - 0.5, 6, 1);
       }
-      if (W < 860) return;
-      const up = i % 2 === 0;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = up ? 'bottom' : 'top';
-      ctx.font = `400 9.5px ${MONO}`;
-      ctx.fillStyle = rgba(CYAN, 0.7 * g.k * alpha);
-      ctx.fillText(String(i + 1).padStart(2, '0'), x, up ? top - 22 : bot + 8);
-      ctx.font = `500 10.5px ${MONO}`;
-      ctx.fillStyle = rgba([226, 232, 244], 0.85 * g.k * alpha);
-      ctx.fillText(STAGES[i].toUpperCase(), x, up ? top - 7 : bot + 22);
     });
 
     // Carriles tras "emparejar"
@@ -197,11 +181,6 @@ SX.pipe = (() => {
           ctx.fillStyle = 'rgba(6,9,16,0.9)';
         }
       });
-      if (W >= 860 && mk === 0) {
-        ctx.font = `500 10.5px ${MONO}`; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-        ctx.fillStyle = rgba(CYAN, 0.85);
-        ctx.fillText('CONTEXTO', END + 26, MID + BAND + 30);
-      }
     }
     // Destello al nacer el grafo
     if (mk > 0) {
@@ -211,13 +190,6 @@ SX.pipe = (() => {
       ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     }
 
-    // Contadores
-    if (elIn && phase === 'flow') {
-      const f = (n) => new Intl.NumberFormat('es-CO').format(Math.round(n));
-      elIn.textContent = f(stats.in * 37);
-      elDrop.textContent = f((stats.dropped + stats.merged) * 37);
-      elOut.textContent = f(stats.out * 0.6);
-    }
     if (phase === 'merge' && mk >= 1) { on = false; cancelAnimationFrame(raf); ctx.clearRect(0, 0, W, H); }
   }
 
@@ -231,7 +203,6 @@ SX.pipe = (() => {
     el = section; done = onDone;
     cv = el.querySelector('canvas.pipe');
     ctx = cv.getContext('2d');
-    elIn = el.querySelector('[data-pin]'); elDrop = el.querySelector('[data-pdrop]'); elOut = el.querySelector('[data-pout]');
     layout();
     parts = []; stats = { in: 0, out: 0, dropped: 0, merged: 0 };
     gates = STAGES.map(() => ({ k: 0, act: 0 }));
