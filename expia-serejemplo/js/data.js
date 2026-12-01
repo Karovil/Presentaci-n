@@ -43,13 +43,12 @@ SX.scenes = [
     tone: 'orange',
   },
   {
-    id: 'race', type: 'race', name: 'La carrera', t: 23,
-    notes: 'Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.',
-    k: 'La carrera',
-    att: { n: '7', u: 'días antes', l: 'de que exista la solución, los atacantes ya están usando la falla', src: 'Mandiant M-Trends 2026' },
-    def: { n: '3', u: 'meses', l: 'usaron <b>ARTEX</b>, una herramienta de ataque con IA, antes de la alerta del FBI (agosto → noviembre)', src: 'FBI FLASH-20261113-001' },
-    patch: 'Llega la solución',
-    line: 'Muchas veces, <b>la solución llega después del ataque.</b>',
+    id: 'maze', type: 'maze', name: 'El laberinto', t: 23,
+    notes: 'Así nos ve un atacante: nuestra superficie de exposición es un laberinto. Prueba cada entrada, el portal web, la VPN, el correo, un proveedor, hasta encontrar el camino al core. Y el laberinto cambia todos los días: cada cambio abre una puerta nueva.',
+    k: 'Cómo nos ve un atacante',
+    big: 'No ve muros. <b>Ve caminos.</b>',
+    sub: 'Recorre nuestra superficie de exposición probando cada entrada hasta encontrar la que nadie está mirando.',
+    line: 'Y el laberinto <b>cambia todos los días</b>.',
   },
   {
     id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 20,
@@ -167,9 +166,7 @@ SX.scenes = [
 
 SX.sources = [
   'IBM · Cost of a Data Breach 2026',
-  'Mandiant · M-Trends 2026',
   'Sophos · ransomware en servicios financieros 2026',
-  'FBI · FLASH-20261113-001 (ARTEX)',
   'CrowdStrike · nov 2026',
   'Prensa 2026 (Reuters, Euronews, Washington Post, Portafolio, Infobae, SecurityWeek)',
 ];

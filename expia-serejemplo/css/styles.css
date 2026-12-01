@@ -124,21 +124,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .arrow-up { color: var(--red); font-weight: 500; }
 
 /* Carrera */
-.race { display: grid; gap: 14px; margin: 6px 0 8px; }
-.race__row { display: grid; grid-template-columns: minmax(150px, auto) 1fr; gap: 22px; align-items: center; }
-.race__n { font-size: clamp(54px, 7vw, 96px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
-.race__n small { font-size: 0.3em; color: var(--ink-2); margin-left: 6px; letter-spacing: 0; }
-.att .race__n { color: var(--red); }
-.def .race__n { color: var(--ink-2); }
-.race__l b { color: var(--ink); }
-.race__l { font-size: clamp(14px, 1.3vw, 17px); color: var(--ink-2); line-height: 1.4; max-width: 34ch; }
-.race__bar { position: relative; height: 2px; background: var(--line); margin: 8px 0; }
-.race__bar i { position: absolute; top: -1px; height: 4px; border-radius: 2px; transform-origin: left; transform: scaleX(0); transition: transform 1.6s var(--ease); }
-.race__bar .a { left: 0; width: 14%; background: var(--red); transition-delay: 0.9s; }
-.race__bar .b { left: 14%; width: 86%; background: var(--dim); transition-delay: 1.6s; transition-duration: 3s; }
-.is-active .race__bar i { transform: scaleX(1); }
-.race__patch { position: absolute; left: 14%; top: -22px; transform: translateX(-50%); font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--yellow); }
-.race__patch::after { content: ''; position: absolute; left: 50%; top: 16px; width: 1px; height: 14px; background: var(--yellow); }
 
 /* IA */
 .center--ai .k { color: var(--violet); }
@@ -246,6 +231,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .proof i { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
 .is-active .proof { opacity: 1; }
 
+/* ---------- El laberinto ---------- */
+canvas.maze { position: absolute; inset: 0; width: 100%; height: 100%; }
+.maze-text { max-width: min(400px, 30vw); }
+.k--red { color: var(--red); }
+.h2--maze { font-size: clamp(30px, 3.6vw, 52px); margin-bottom: 14px; }
+.h2--maze b { color: var(--red); }
+.maze-text .sub { max-width: 34ch; }
+.maze-line { margin-top: 22px; font-size: clamp(16px, 1.6vw, 22px); color: var(--ink-2); }
+.maze-line b { color: var(--yellow); }
+.hacker { position: absolute; left: calc(var(--pad) - 20px); bottom: 0; width: min(30vw, 400px); filter: drop-shadow(0 0 40px rgba(255, 69, 88, 0.12)); }
+.hacker svg { display: block; width: 100%; height: auto; }
+.hacker__body { animation: breathe 5s ease-in-out infinite; transform-origin: 50% 100%; }
+.hacker__eye { filter: drop-shadow(0 0 6px #ff4558) drop-shadow(0 0 14px #ff4558); animation: eyes 6s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.012); } }
+@keyframes eyes { 0%, 46%, 50%, 100% { transform: scaleY(1); opacity: 1; } 48% { transform: scaleY(0.1); } 70% { opacity: 0.75; } }
+.scene:not(.is-active) > .hacker { transform: translateY(40px); }
+
 /* ---------- Sonido ---------- */
 .top__right { display: flex; align-items: center; gap: 10px; }
 .snd { display: flex; align-items: flex-end; gap: 2px; height: 30px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 30px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); }
@@ -279,7 +281,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .top { flex-wrap: wrap; padding-top: 12px; }
   .top__scene { display: none; }
   .col, .col--wide { max-width: none; right: var(--pad); }
-  .race__row { grid-template-columns: 1fr; gap: 4px; }
+  .hacker { display: none; }
+  .maze-text { right: var(--pad); max-width: none; }
+  .maze-text .sub, .maze-line { display: none; }
   .pillars { grid-template-columns: 1fr 1fr; bottom: 50px; }
   .pillars div { padding: 10px 12px; }
   .pillars div:not(.pillars__decide) span { display: none; }

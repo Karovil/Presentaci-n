@@ -18,8 +18,8 @@ Este es el radar de 2026 para la banca: JPMorgan, Visa y Mastercard en noviembre
 **03 · Lo que cuesta (0:46)**
 Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.
 
-**04 · La carrera (1:03)**
-Es una carrera: los atacantes usan una falla una semana antes de que exista la solución. Con ARTEX, una herramienta de ataque con IA, la alerta del FBI llegó tres meses tarde. La solución llega después del ataque.
+**04 · El laberinto (1:03)**
+Así nos ve un atacante: nuestra superficie de exposición es un laberinto. Prueba cada entrada, el portal web, la VPN, el correo, un proveedor, hasta encontrar el camino al core. Y el laberinto cambia todos los días: cada cambio abre una puerta nueva.
 
 **05 · El atacante ya automatizó (1:26)**
 Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?
@@ -63,9 +63,7 @@ Cinco minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la ma
   - TruStage y los dos bancos de EE. UU. atacados vía proveedor. [UpGuard](https://www.upguard.com/blog/biggest-data-breaches-financial-services) · [PKWARE](https://www.pkware.com/blog/2026-data-breaches)
   - Banca de Corea del Sur y KelpDAO. [Integrity360](https://insights.integrity360.com/the-biggest-cyber-attacks-of-2026-so-far-key-lessons-for-businesses)
 - **Costo en el sector financiero, USD 6,29 M (IBM 2026)** y **mediana de rescate de USD 3 M (Sophos 2026)**. [CybelAngel](https://cybelangel.com/blog/financial-services-cybersecurity-the-ultimate-guide/) · [Invenio IT](https://invenioit.com/continuity/ransomware-attacks-finance/)
-- **Explotación 7 días antes del parche (Mandiant M-Trends 2026).** [VulnCheck](https://www.vulncheck.com/blog/state-of-exploitation-1h-2026)
 - **1 de cada 4 incidentes de seguridad usa IA (IBM 2026).** [Help Net Security](https://www.helpnetsecurity.com/2026/07/30/ibm-cost-of-a-data-breach-2026/)
-- **ARTEX: herramienta de ataque con IA usada desde al menos agosto de 2026; aviso del FBI FLASH-20261113-001 (13 nov).** ARTEX no es una vulnerabilidad: aprovecha debilidades ya conocidas (contraseñas, claves sin rotar). [SafeBreach](https://www.safebreach.com/blog/artex-ai-attack-framework-fbi-flash-alert-20261113-001-safebreach-coverage/) · [SOCRadar](https://socradar.io/blog/artex-ai-pentest-tool-what-security-teams-need-to-know/)
 - **Orquestador de IA y agentes: +200 organizaciones en al menos 14 países en 11 días, desde el 17 de octubre (CrowdStrike, campaña Vapor Panda con ARTEX).** [Help Net Security](https://www.helpnetsecurity.com/2026/11/03/ai-powered-cyberattacks-artex-cyberstrikeai/) · [Phoenix Security](https://phoenix.security/artex-agentic-offensive-frameworks-machine-speed-intrusions/)
 
 **Antes de presentar, verifica en los informes originales.** Varias cifras llegan por medios y blogs de proveedores.

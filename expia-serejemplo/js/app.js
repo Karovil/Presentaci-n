@@ -27,15 +27,30 @@
         <p class="sub">${d.sub}</p>
         <p class="src">${d.src}</p>
       </div>`,
-    race: (d) => `
-      <div class="col col--wide">
-        <p class="k">${d.k}</p>
-        <div class="race">
-          <div class="race__row att"><p class="race__n">${d.att.n}<small>${d.att.u}</small></p><div><p class="race__l">${d.att.l}</p><p class="src">${d.att.src}</p></div></div>
-          <div class="race__bar"><i class="a"></i><i class="b"></i><span class="race__patch">${d.patch}</span></div>
-          <div class="race__row def"><p class="race__n">${d.def.n}<small>${d.def.u}</small></p><div><p class="race__l">${d.def.l}</p><p class="src">${d.def.src}</p></div></div>
-        </div>
-        <p class="lead lead--s">${d.line}</p>
+    maze: (d) => `
+      <canvas class="maze" aria-hidden="true"></canvas>
+      <div class="hacker" aria-hidden="true">
+        <svg viewBox="0 0 400 520">
+          <defs>
+            <radialGradient id="hk-glow" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#ff4558" stop-opacity=".35"/><stop offset=".55" stop-color="#ff4558" stop-opacity=".06"/><stop offset="1" stop-color="#ff4558" stop-opacity="0"/></radialGradient>
+            <linearGradient id="hk-rim" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4558" stop-opacity=".75"/><stop offset=".5" stop-color="#ff4558" stop-opacity=".12"/><stop offset="1" stop-color="#5ee2ff" stop-opacity=".05"/></linearGradient>
+            <radialGradient id="hk-face" cx="60%" cy="70%" r="70%"><stop offset="0" stop-color="#2a0a10"/><stop offset=".6" stop-color="#07080c"/><stop offset="1" stop-color="#000"/></radialGradient>
+          </defs>
+          <ellipse cx="220" cy="470" rx="230" ry="90" fill="url(#hk-glow)"/>
+          <path class="hacker__body" d="M205 30C122 30 84 104 82 184c-1 52 12 92 34 116C62 330 22 392 4 520h400c-16-128-58-190-112-220 22-24 36-64 34-116-2-80-40-154-121-154z" fill="#06080c" stroke="url(#hk-rim)" stroke-width="2"/>
+          <path d="M205 112c-50 0-74 50-72 96 2 46 30 80 72 82 42-2 70-36 72-82 2-46-22-96-72-96z" fill="url(#hk-face)"/>
+          <path d="M150 116c18-30 40-42 55-42s38 12 56 42" fill="none" stroke="#ff4558" stroke-opacity=".18" stroke-width="2"/>
+          <g class="hacker__eyes"><ellipse class="hacker__eye" cx="186" cy="202" rx="10" ry="3.6" fill="#ff4558"/><ellipse class="hacker__eye" cx="236" cy="202" rx="10" ry="3.6" fill="#ff4558"/></g>
+          <path d="M128 372h176l10 104H118z" fill="#0b0e15" stroke="#ff4558" stroke-opacity=".4" stroke-width="1.5"/>
+          <path d="M128 372h176" stroke="#ff8a95" stroke-opacity=".7" stroke-width="2"/>
+          <path d="M104 476h224l18 22H86z" fill="#090c12" stroke="#ff4558" stroke-opacity=".25"/>
+        </svg>
+      </div>
+      <div class="corner tl maze-text">
+        <p class="k k--red">${d.k}</p>
+        <h2 class="h2 h2--maze">${d.big}</h2>
+        <p class="sub">${d.sub}</p>
+        <p class="maze-line">${d.line}</p>
       </div>`,
     ai: (d) => `
       <div class="center center--ai">
@@ -117,7 +132,7 @@
     hook()   { RD.view({ cx: 0.5, cy: 0.5, r: 0.4, dim: 0.35 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
     world()  { RD.view({ cx: narrow() ? 0.5 : 0.6, cy: 0.55, r: 0.36, dim: 1 }); RD.showEvents(true); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
     money()  { RD.view(side({ cx: 0.78, cy: 0.5, r: 0.42, dim: 0.4 })); RD.showEvents(false, 'faint'); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
-    race()   { RD.view(side({ cx: 0.86, cy: 0.5, r: 0.46, dim: 0.22 })); RD.showEvents(false, 'faint'); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
+    maze()   { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.5, dim: 0.12 }); RD.showEvents(false); RD.showNoise(0); RD.showChain(false); hubs(0, 0); },
     ai()     { RD.view({ cx: 0.5, cy: 0.5, r: 0.48, dim: 0.22 }); RD.showEvents(false); RD.showNoise(0.35); RD.showChain(false); hubs(0, 0); },
     noise()  { RD.view({ cx: 0.5, cy: 0.52, r: 0.42, dim: 0.85 }); RD.showEvents(false); RD.showNoise(1); RD.showChain(false); hubs(0, 0); },
     what()   { RD.view({ cx: narrow() ? 0.5 : 0.63, cy: 0.53, r: 0.34, dim: 0.45 }); RD.showEvents(false); RD.collapseNoise('hub'); RD.showChain(false); hubs(1, 0); },
@@ -195,6 +210,7 @@
     [...pace.children].forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); if (k !== i) b.style.setProperty('--p', k < i ? 1 : 0); });
     if (S[i].id !== 'next') RD.soon(false);
     radarFor[S[i].id]();
+    if (S[i].type === 'maze') SX.maze.start(secs[i]); else SX.maze.stop();
     SX.sound.scene(S[i].id);
     countUp(secs[i]);
     if (S[i].id === 'close' && t0 !== null && !stopped) stopped = performance.now();

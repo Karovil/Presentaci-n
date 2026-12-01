@@ -241,12 +241,12 @@ SX.sound = (() => {
     const s = ac.createOscillator(), sg = ac.createGain();
     s.frequency.setValueAtTime(75, hitAt); s.frequency.exponentialRampToValueAtTime(40, hitAt + 0.9);
     s.connect(sg); sg.connect(master);
-    env(sg, hitAt, 1, 0.01, 2.6);
+    env(sg, hitAt, 0.45, 0.015, 2.6);
     s.start(hitAt); s.stop(hitAt + 2.5);
     const n = noise(), ng = ac.createGain(), nf = ac.createBiquadFilter();
     nf.type = 'lowpass'; nf.frequency.setValueAtTime(2500, hitAt); nf.frequency.exponentialRampToValueAtTime(200, hitAt + 1);
     n.connect(nf); nf.connect(ng); ng.connect(bus);
-    env(ng, hitAt, 0.1, 0.005, 1.2);
+    env(ng, hitAt, 0.05, 0.005, 1.2);
     n.start(hitAt); n.stop(hitAt + 1.3);
 
     // Acorde de metales en La mayor, amplio y luminoso
@@ -265,13 +265,13 @@ SX.sound = (() => {
     });
     pre.connect(ws); ws.connect(f); f.connect(g); g.connect(bus);
     g.gain.setValueAtTime(0.0001, hitAt);
-    g.gain.linearRampToValueAtTime(0.5, hitAt + 0.06);
-    g.gain.setTargetAtTime(0.24, hitAt + 0.3, 1.4);
+    g.gain.linearRampToValueAtTime(0.26, hitAt + 0.08);
+    g.gain.setTargetAtTime(0.15, hitAt + 0.3, 1.4);
     g.gain.setTargetAtTime(0.0001, hitAt + 5, 1.6);
 
     // Brillo: campanas altas que se abren después del golpe
-    [76, 81, 85, 88].forEach((m, i) => pluck(hitAt + 0.5 + i * 0.32, m, 0.05));
-    pad(hitAt + 0.4, [57, 64, 69, 73, 76], 4, 0.05);
+    [76, 81, 85, 88].forEach((m, i) => pluck(hitAt + 0.5 + i * 0.32, m, 0.035));
+    pad(hitAt + 0.4, [57, 64, 69, 73, 76], 4, 0.035);
   }
 
   /* ---------- Reloj de eventos ---------- */
@@ -289,7 +289,7 @@ SX.sound = (() => {
   }
 
   /* ---------- Por escena ---------- */
-  const PART1 = ['world', 'money', 'race', 'ai', 'noise'];
+  const PART1 = ['world', 'money', 'maze', 'ai', 'noise'];
   const SOLUTION = ['what', 'agents', 'done', 'expia', 'next'];
   function scene(id) {
     if (!init()) return;
@@ -332,6 +332,20 @@ SX.sound = (() => {
     }
   }
 
+  /* El atacante encuentra la ruta: golpe grave y un tono disonante breve */
+  function cue() {
+    if (!ac || mode !== 'maze') return;
+    const t = ac.currentTime + 0.02;
+    kick(t, 0.5);
+    [[220, 0], [233.1, 0]].forEach(([fr]) => {
+      const o = ac.createOscillator(), g = ac.createGain(), f = ac.createBiquadFilter();
+      o.type = 'sawtooth'; o.frequency.value = fr; f.type = 'lowpass'; f.frequency.value = 900;
+      o.connect(f); f.connect(g); g.connect(bus);
+      env(g, t, 0.035, 0.02, 1.6);
+      o.start(t); o.stop(t + 1.7);
+    });
+  }
+
   function toggle() {
     on = !on;
     if (ac) master.gain.setTargetAtTime(on ? VOL : 0, ac.currentTime, 0.08);
@@ -344,5 +358,5 @@ SX.sound = (() => {
   addEventListener('pointerdown', wake);
   addEventListener('keydown', wake);
 
-  return { scene, toggle, get on() { return on; } };
+  return { scene, cue, toggle, get on() { return on; } };
 })();

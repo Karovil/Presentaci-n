@@ -28,7 +28,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 | 01 | Cinco minutos | 16 | Tenemos 5 minutos. Un atacante necesita menos. |
 | 02 | La banca, en la mira | 30 | JPMorgan, BBVA y Nu, banca de Corea, TruStage… La puerta estaba abierta. |
 | 03 | Lo que cuesta | 17 | USD 6,29 M por incidente de seguridad en una entidad financiera. |
-| 04 | La carrera | 23 | Atacan 7 días antes de la solución; con ARTEX la alerta llegó 3 meses tarde. |
+| 04 | El laberinto | 23 | Un atacante ve la superficie de exposición como un laberinto que cambia: prueba cada entrada hasta llegar al core. |
 | 05 | El atacante ya automatizó | 20 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días. |
 | 06 | Vista aislada | 20 | Vemos el contexto de la organización de forma aislada. |
 | 07 | Qué es EXPIA | 30 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
@@ -49,6 +49,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 - `js/data.js` — **todo el texto**, cifras, tiempos y guion (editar solo aquí)
 - `js/radar.js` — el radar (lienzo): barrido, incidentes, ruido, agentes y ruta
 - `js/sound.js` — música de suspenso (Web Audio)
+- `js/maze.js` — el laberinto del atacante (escena 04)
 - `js/app.js` — escenas, reloj, contadores y navegación
 - `css/styles.css` — identidad visual de EXPIA
 - `GUION.md` — guion completo y fuentes
