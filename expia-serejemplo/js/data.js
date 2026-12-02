@@ -53,7 +53,7 @@ SX.scenes = [
     line: 'Y el laberinto <b>cambia todos los días</b>.',
   },
   {
-    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 20,
+    id: 'ai', type: 'ai', name: 'El atacante ya automatizó', t: 20, hidden: true,
     notes: 'Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de doscientas organizaciones en once días. Ellos usan agentes. ¿Y nosotros?',
     stats: [
       { n: 200, pre: '+', l: 'organizaciones' },
@@ -112,7 +112,7 @@ SX.scenes = [
     note: 'Agentes de IA y módulos de consulta · la decisión siempre es humana',
   },
   {
-    id: 'done', type: 'done', name: 'Lo que ya hicimos', t: 37,
+    id: 'done', type: 'done', name: 'Lo que ya hicimos', t: 37, hidden: true,
     notes: 'Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabilidades de un activo. Revisamos si las excepciones que piden los administradores tienen una justificación válida. Encontramos controles que no están exceptuados y aun así no se aplican. Y cruzamos vulnerabilidades con controles para saber qué tan expuesto está realmente ese componente.',
     k: 'Lo que ya hicimos',
     big: 'No es una idea. <em>Ya lo pusimos a prueba.</em>',
