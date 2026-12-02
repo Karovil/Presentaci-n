@@ -255,6 +255,11 @@ canvas.maze { position: absolute; inset: 0; width: 100%; height: 100%; }
 @keyframes eyes { 0%, 46%, 50%, 100% { transform: scaleY(1); opacity: 1; } 48% { transform: scaleY(0.1); } 70% { opacity: 0.75; } }
 .scene:not(.is-active) > .hacker { transform: translateY(40px); }
 
+/* Frase de excelencia (Qué es EXPIA) */
+.excel { margin-top: 26px; padding-left: 16px; border-left: 2px solid var(--green); font-size: clamp(17px, 1.7vw, 23px); line-height: 1.3; color: var(--ink-2); opacity: 0; transform: translateY(8px); transition: opacity 0.9s var(--ease) 2.2s, transform 0.9s var(--ease) 2.2s; }
+.excel b { color: var(--green); font-weight: 500; }
+.is-active .excel { opacity: 1; transform: none; }
+
 /* ---------- Sonido ---------- */
 .top__right { display: flex; align-items: center; gap: 10px; }
 .snd { display: flex; align-items: flex-end; gap: 2px; height: 30px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 30px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); }

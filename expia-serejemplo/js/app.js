@@ -72,6 +72,7 @@
         <p class="k">${d.k}</p>
         <p class="brand brand--l">${d.title}</p>
         <h2 class="h2">${d.big}</h2>
+        ${d.excel ? `<p class="excel">${d.excel}</p>` : ''}
       </div>
       <p class="bottom-line bottom-line--cyan">${d.line}</p>`,
     hubAgents: (d) => `

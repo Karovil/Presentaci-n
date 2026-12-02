@@ -80,10 +80,11 @@ SX.scenes = [
   },
   {
     id: 'what', type: 'hubSources', name: 'Qué es EXPIA', t: 30,
-    notes: 'Por eso estamos construyendo EXPIA: el orquestador de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.',
+    notes: 'Por eso estamos construyendo EXPIA: el orquestador de ciberseguridad de la organización. Porque excelencia es ver nuestra exposición antes que el atacante. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.',
     k: 'La solución',
     title: 'EXPIA',
     big: 'El <em>orquestador de ciberseguridad</em> de la organización.',
+    excel: '<b>Excelencia</b> es ver nuestra exposición antes que el atacante.',
     line: 'No reemplaza lo que tenemos. <b>Lo conecta.</b>',
     sources: [
       { l: 'Vulnerabilidades',   s: 'Qué está débil',              c: 'orange' },

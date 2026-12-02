@@ -28,7 +28,7 @@ Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de d
 Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.
 
 **07 · Qué es EXPIA (2:06)**
-Por eso estamos construyendo EXPIA: el orquestador de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
+Por eso estamos construyendo EXPIA: el orquestador de ciberseguridad de la organización. Porque excelencia es ver nuestra exposición antes que el atacante. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
 
 **08 · Agentes y módulos (2:36)**
 Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.
