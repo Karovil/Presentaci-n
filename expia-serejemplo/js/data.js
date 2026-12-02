@@ -6,6 +6,8 @@
    Todo el texto visible está aquí. Para cambiar un mensaje, edita solo
    este archivo. `t` = segundos asignados a la escena en modo automático
    (la suma es 300). `notes` = lo que dice quien presenta.
+   `hidden: true` oculta una escena de forma temporal sin borrarla: quita esa
+   línea para que vuelva a aparecer.
    ========================================================================== */
 window.SX = window.SX || {};
 
@@ -33,7 +35,7 @@ SX.scenes = [
     line: 'Bancos distintos. Países distintos. Un mismo patrón: <b>la puerta estaba abierta</b>.',
   },
   {
-    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 17,
+    id: 'money', type: 'stat', name: 'Lo que cuesta', t: 17, hidden: true,
     notes: 'Y dejar esa puerta abierta cuesta: más de seis millones de dólares por cada incidente de seguridad en una entidad financiera.',
     k: 'Sector financiero · 2026',
     prefix: 'USD', value: 6.29, dec: 2, unit: 'M',
@@ -66,7 +68,7 @@ SX.scenes = [
     line: 'Ellos ya trabajan con agentes de IA. <b>¿Y nosotros?</b>',
   },
   {
-    id: 'noise', type: 'noise', name: 'Vista aislada', t: 20,
+    id: 'noise', type: 'noise', name: 'Vista aislada', t: 20, hidden: true,
     notes: 'Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.',
     counts: [
       { n: 12, l: 'herramientas que no conversan' },
@@ -123,7 +125,7 @@ SX.scenes = [
     line: 'Lo que antes se revisaba por separado, <b>ahora se cruza</b>.',
   },
   {
-    id: 'expia', type: 'expia', name: 'El camino al core', t: 30,
+    id: 'expia', type: 'expia', name: 'El camino al core', t: 30, hidden: true,
     notes: 'Todo entra a EXPIA, de muchas fuentes y en muchos formatos. Lo filtramos, lo normalizamos, lo emparejamos con cada activo, lo relacionamos y lo fusionamos. Y de ahí nace un solo grafo: el camino que un atacante recorrería hasta el core y nuestros clientes. Ya trazamos rutas así en dominios no productivos expuestos a Internet. Las decisiones las tomamos nosotros.',
     big: 'Nos muestra el camino que un atacante recorrería <em>hasta el core</em>.',
     chain: [
@@ -144,7 +146,7 @@ SX.scenes = [
     note: 'Ruta al core ilustrativa',
   },
   {
-    id: 'next', type: 'next', name: 'Lo que sigue', t: 27,
+    id: 'next', type: 'next', name: 'Lo que sigue', t: 27, hidden: true,
     notes: 'Lo que sigue: incorporar las reglas y los controles de la organización para ver la superficie de exposición completa. Y después, disponibilizar EXPIA para las áreas de inteligencia y defensa.',
     k: 'Lo que sigue',
     big: 'De un activo a <em>toda la organización</em>.',

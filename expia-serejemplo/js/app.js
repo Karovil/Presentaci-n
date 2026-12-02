@@ -2,8 +2,9 @@
    EXPIA · SER EJEMPLO — ESCENAS, RELOJ Y NAVEGACIÓN
    ========================================================================== */
 (() => {
-  const S = SX.scenes, RD = SX.radar;
-  const byId = Object.fromEntries(S.map((s) => [s.id, s]));
+  // Las escenas con `hidden: true` quedan ocultas (sin borrarlas)
+  const S = SX.scenes.filter((s) => !s.hidden), RD = SX.radar;
+  const byId = Object.fromEntries(SX.scenes.map((s) => [s.id, s]));
   const stage = document.getElementById('stage');
   const fmt = (n) => new Intl.NumberFormat('es-CO').format(n);
   const narrow = () => innerWidth < 860;

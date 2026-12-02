@@ -38,6 +38,9 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 | 11 | Lo que sigue | 27 | Hoy probado → reglas y controles → disponibilización para inteligencia y defensa. |
 | 12 | Cierre | 23 | EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo. |
 
+> **Ocultas temporalmente:** 03 Lo que cuesta, 06 Vista aislada, 10 El camino al core y 11 Lo que sigue.
+> Siguen en `js/data.js` con `hidden: true`; borra esa marca para que vuelvan.
+
 ## Controles
 - `→` / espacio / scroll: avanzar · `←`: retroceder · `F`: pantalla completa · `M`: música
 - `N`: mostrar el guion de la escena (notas del presentador)
