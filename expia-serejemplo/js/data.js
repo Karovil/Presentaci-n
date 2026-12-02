@@ -145,13 +145,13 @@ SX.scenes = [
   },
   {
     id: 'next', type: 'next', name: 'Lo que sigue', t: 27,
-    notes: 'Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.',
+    notes: 'Lo que sigue: incorporar las reglas y los controles de la organización para ver la superficie de exposición completa. Y después, disponibilizar EXPIA para las áreas de inteligencia y defensa.',
     k: 'Lo que sigue',
     big: 'De un activo a <em>toda la organización</em>.',
     steps: [
       { when: 'Hoy',      l: 'Probado',          s: 'Vulnerabilidades · línea base · excepciones · rutas de ataque', state: 'done' },
-      { when: 'Próximo',  l: 'Firewall y GRC',   s: 'Más capacidad de análisis sobre la superficie de exposición', state: 'next' },
-      { when: 'Después',  l: 'Otras áreas',      s: 'Disponible para inteligencia y defensa', state: 'later' },
+      { when: 'Próximo',  l: 'Reglas y controles', s: 'Más capacidad de análisis sobre la superficie de exposición', state: 'next' },
+      { when: 'Después',  l: 'Disponibilización', s: 'EXPIA al servicio de las áreas de inteligencia y defensa', state: 'later' },
     ],
   },
   {

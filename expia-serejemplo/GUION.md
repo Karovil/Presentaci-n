@@ -40,7 +40,7 @@ Y no es una idea: ya lo pusimos a prueba. Evaluamos el regulatorio de vulnerabil
 Todo entra a EXPIA, de muchas fuentes y en muchos formatos. Lo filtramos, lo normalizamos, lo emparejamos con cada activo, lo relacionamos y lo fusionamos. Y de ahí nace un solo grafo: el camino que un atacante recorrería hasta el core y nuestros clientes. Ya trazamos rutas así en dominios no productivos expuestos a Internet. Las decisiones las tomamos nosotros.
 
 **11 · Lo que sigue (4:10)**
-Lo que sigue: conectarnos al firewall y a GRC para ver la superficie de exposición completa. Y después, ponerlo a disposición de las áreas de inteligencia y defensa.
+Lo que sigue: incorporar las reglas y los controles de la organización para ver la superficie de exposición completa. Y después, disponibilizar EXPIA para las áreas de inteligencia y defensa.
 
 **12 · Cierre (4:37)**
 Cinco minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la mantiene en el radar. Hagamos de nuestra organización el ejemplo.
@@ -53,7 +53,7 @@ Cinco minutos. El mundo no se detuvo, y nuestra exposición tampoco. EXPIA la ma
 - **¿En qué se diferencia de una herramienta comercial?** No reemplaza herramientas: las conecta y cruza su información con el contexto de la organización.
 - **¿Qué pasa si la IA se equivoca?** EXPIA explica con evidencia y no ejecuta cambios. Las decisiones las toma el equipo.
 - **¿Por qué no prioriza?** Priorizar es tarea de Riesgos. EXPIA les entrega la superficie de exposición consolidada.
-- **¿Qué sigue?** Conectar el firewall y GRC, y ponerlo a disposición de las áreas de inteligencia y defensa.
+- **¿Qué sigue?** Incorporar reglas y controles (firewall y GRC) y disponibilizar EXPIA para las áreas de inteligencia y defensa.
 
 ## Fuentes (2026)
 - **Incidentes en banca**
