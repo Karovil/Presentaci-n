@@ -4,7 +4,7 @@
 **Estructura:** el mundo y la banca (≈ 2:06) → **EXPIA, la solución** (≈ 2:54): qué es, cómo orquesta agentes, lo que ya hicimos y lo que sigue.
 
 ## Qué decir de EXPIA (en simple)
-- **Qué es:** el primer orquestador de agentes de ciberseguridad de la organización.
+- **Qué es:** el orquestador de ciberseguridad de la organización.
 - **A qué se conecta:** vulnerabilidades, evaluación de controles CIS, excepciones a líneas base, firewall, GRC, activos, identidades e inteligencia de amenazas. No reemplaza nada: lo conecta.
 - **Cómo funciona:** como un director de orquesta. Reparte cada pregunta entre tres agentes especialistas (ARGUS, AEGIS, AGORA) y módulos de consulta (CVE y aplicaciones), y une sus respuestas.
 - **Qué entrega:** la superficie de exposición completa: el camino que un atacante recorrería hasta el core, explicado y consolidado en un solo mapa. No prioriza ni decide: las decisiones las tomamos nosotros.
@@ -28,7 +28,7 @@ Y ya automatizaron: un orquestador de IA dirigió a sus agentes contra más de d
 Nosotros vemos la organización por partes: vulnerabilidades en una herramienta, controles en otra, excepciones en otra. Nadie ve la exposición completa.
 
 **07 · Qué es EXPIA (2:06)**
-Por eso estamos construyendo EXPIA: el primer orquestador de agentes de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
+Por eso estamos construyendo EXPIA: el orquestador de ciberseguridad de la organización. No reemplaza lo que tenemos: lo conecta. Vulnerabilidades, controles CIS, excepciones, activos… y pronto el firewall y GRC.
 
 **08 · Agentes y módulos (2:36)**
 Funciona como un director de orquesta: reparte cada pregunta entre tres agentes, ARGUS para vulnerabilidades, AEGIS para controles y excepciones, AGORA para la postura, y módulos de consulta de fallas y aplicaciones. Y une las respuestas.

@@ -31,7 +31,7 @@ El problema (≈ 2:06) y la solución con lo que ya hicimos y lo que sigue (≈ 
 | 04 | El laberinto | 23 | Un atacante ve la superficie de exposición como un laberinto que cambia: prueba cada entrada hasta llegar al core. |
 | 05 | El atacante ya automatizó | 20 | Un orquestador de IA y sus agentes: +200 organizaciones, 14 países, 11 días. |
 | 06 | Vista aislada | 20 | Vemos el contexto de la organización de forma aislada. |
-| 07 | Qué es EXPIA | 30 | El primer orquestador de agentes de ciberseguridad. Firewall y GRC: próximamente. |
+| 07 | Qué es EXPIA | 30 | El orquestador de ciberseguridad de la organización. Firewall y GRC: próximamente. |
 | 08 | Agentes y módulos | 27 | ARGUS, AEGIS, AGORA y módulos de consulta de CVE y aplicaciones. |
 | 09 | Lo que ya hicimos | 37 | Regulatorio de vulnerabilidades, excepciones, controles sin aplicar, exposición del componente. |
 | 10 | El camino al core | 30 | Primero, señales de muchas fuentes se filtran, normalizan y organizan (solo puntos, sin radar de fondo); de ahí nace el grafo de ataque. Ve · Explica · Consolida. |
